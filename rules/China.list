@@ -139,6 +139,8 @@ DOMAIN-SUFFIX,dianzhangzhipin.com
 DOMAIN-SUFFIX,weizhipin.com
 DOMAIN-SUFFIX,kanzhun.com
 
+DOMAIN-SUFFIX,map.baidu.com
+
 # --- 极验 ---
 DOMAIN-SUFFIX,geetest.com
 DOMAIN-SUFFIX,geevisit.com
