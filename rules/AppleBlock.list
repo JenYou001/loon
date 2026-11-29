@@ -9,14 +9,12 @@ DOMAIN,iadmoo.apple.com
 DOMAIN,iadsdk.apple.com
 DOMAIN,iadworkbench.apple.com
 DOMAIN,marketing.services.apple
-DOMAIN,performance-partners.apple.com
 DOMAIN,prd-usw2-requestattribution-iad.apple.com
 DOMAIN,proxy-skadnetwork.apple.com
 DOMAIN,qa-iad.apple.com
 DOMAIN,qwapi.apple.com
 DOMAIN-SUFFIX,qwapi.com
 DOMAIN,sdkintg-iad.apple.com
-DOMAIN,sdkintgiad.apple.com
 DOMAIN,aios-otel-collector.g.apple.com
 DOMAIN,axm-telemetry.apple.com
 DOMAIN,cstat.apple.com
@@ -36,7 +34,6 @@ DOMAIN,littlebuddy.apple.com
 DOMAIN,msc-dct-prod.msc.apple.com
 DOMAIN,odin-signals.apple.com
 DOMAIN,phonesubmissions.apple.com
-DOMAIN,radarsubmissions.apple.com
 DOMAIN,securemvt.apple.com
 DOMAIN,securemetrics.apple.com.cn
 DOMAIN,supportmetrics.apple.com
@@ -56,3 +53,9 @@ DOMAIN,stocks-analytics-events.apple.com
 DOMAIN,tv-analytics-events.apple.com
 DOMAIN,weather-analytics-events.apple.com
 DOMAIN,me.apple-dns.net
+DOMAIN,books-analytics-events.news.apple-dns.net
+DOMAIN,notes-analytics-events.news.apple-dns.net
+DOMAIN,stocks-analytics-events.news.apple-dns.net
+DOMAIN,weather-analytics-events.news.apple-dns.net
+DOMAIN,apple.comscoreresearch.com
+DOMAIN,beacon.shazam.com
