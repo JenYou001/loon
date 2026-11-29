@@ -1,3 +1,12 @@
+# ============================================================
+# Apple Block Ruleset (Loon)
+#
+# 用途：阻断 Apple 广告、归因、诊断与遥测端点。
+# 注意：这是独立阻断集，不是 Apple.list 的替代品；请将本文件放在
+# Apple.list 之前加载，并在每行末尾追加 REJECT（或调用方的阻断策略）。
+# ============================================================
+
+# --- 广告、归因与 SKAdNetwork ---
 DOMAIN,ads.apple.com
 DOMAIN,advertising.apple.com
 DOMAIN,advp.apple.com
@@ -15,6 +24,8 @@ DOMAIN,qa-iad.apple.com
 DOMAIN,qwapi.apple.com
 DOMAIN-SUFFIX,qwapi.com
 DOMAIN,sdkintg-iad.apple.com
+
+# --- 诊断、设备提交与遥测 ---
 DOMAIN,aios-otel-collector.g.apple.com
 DOMAIN,axm-telemetry.apple.com
 DOMAIN,cstat.apple.com
@@ -37,6 +48,8 @@ DOMAIN,phonesubmissions.apple.com
 DOMAIN,securemvt.apple.com
 DOMAIN,securemetrics.apple.com.cn
 DOMAIN,supportmetrics.apple.com
+
+# --- App 与媒体分析 ---
 DOMAIN,analytics-events.apple.com
 DOMAIN,app-events.infoapps.apple.com
 DOMAIN,books-analytics-events.apple.com
@@ -52,6 +65,8 @@ DOMAIN,podcasts-analytics-events.apple.com
 DOMAIN,stocks-analytics-events.apple.com
 DOMAIN,tv-analytics-events.apple.com
 DOMAIN,weather-analytics-events.apple.com
+
+# --- Apple DNS、News 与其他遥测端点 ---
 DOMAIN,me.apple-dns.net
 DOMAIN,books-analytics-events.news.apple-dns.net
 DOMAIN,notes-analytics-events.news.apple-dns.net
