@@ -1,12 +1,16 @@
 # ============================================================
-# Apple Block Ruleset (Loon) - 安全稳定版 (1/5)
-# 用途：阻断 Apple 广告、归因与遥测（不影响系统功能与功耗）
+# Apple Block Ruleset (Loon) - 最终安全稳定版
+#
+# 用途：阻断 Apple 广告、归因、诊断与遥测端点（不影响系统功能与功耗）。
+# 注意：这是独立阻断集，不是 Apple.list 的替代品；请将本文件放在
+# Apple.list 之前加载，并在策略中指向 REJECT。
 # ============================================================
 
 # --- 广告、归因与 SKAdNetwork ---
 DOMAIN-SUFFIX,ads.apple.com
 DOMAIN-SUFFIX,iadsdk.apple.com
-DOMAIN,advertising.apple.com
+DOMAIN-SUFFIX,advertising.apple.com
+DOMAIN-SUFFIX,qwapi.com
 DOMAIN,advp.apple.com
 DOMAIN,api-adservices.apple.com
 DOMAIN,banners.itunes.apple.com
@@ -21,7 +25,6 @@ DOMAIN,prd-usw2-requestattribution-iad.apple.com
 DOMAIN,proxy-skadnetwork.apple.com
 DOMAIN,qa-iad.apple.com
 DOMAIN,qwapi.apple.com
-DOMAIN-SUFFIX,qwapi.com
 DOMAIN,sdkintg-iad.apple.com
 
 # --- 诊断、设备提交与遥测 ---
@@ -37,8 +40,6 @@ DOMAIN,diagassets.apple.com
 DOMAIN,diagnostics.apple.com
 DOMAIN,graffiti-tags.apple.com
 DOMAIN,idiagnostics.apple.com
-
-# --- 诊断、设备提交与遥测 (续) ---
 DOMAIN,idiagnostics-mdn1.apple.com
 DOMAIN,iphonesubmissions.apple.com
 DOMAIN,iphonesubmissions-old.apple.com
@@ -69,4 +70,3 @@ DOMAIN,weather-analytics-events.apple.com
 DOMAIN-SUFFIX,news.apple-dns.net
 DOMAIN,apple.comscoreresearch.com
 DOMAIN,beacon.shazam.com
-
