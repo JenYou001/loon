@@ -1,33 +1,36 @@
 # ============================================================
-# Apple Whitelist (Loon Optimized)
+# Apple Proxy Ruleset (Loon Optimized - 2026)
 # ============================================================
 
-# --- Main & Account ---
+# --- Main, Account & Payment ---
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,apple.co
-DOMAIN-SUFFIX,apple.news
-DOMAIN-SUFFIX,apple.tv
 DOMAIN-SUFFIX,appleid.com
+DOMAIN-SUFFIX,apple-pay.com
 
-# --- iCloud & CloudKit ---
+# --- iCloud, CloudKit & MapKit ---
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud.com.cn
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-mapkit.com
-DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,apple-livephotoskit.com
 
-# --- CDN ---
+# --- CDN & Infrastructure (Apple Exclusive) ---
 DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,apple-support.akadns.net
 
-# --- App Store & Media ---
+# --- App Store, Media & Services ---
 DOMAIN-SUFFIX,appstore.com
 DOMAIN-SUFFIX,appsto.re
 DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,applemusic.com
+DOMAIN-SUFFIX,apple.news
+DOMAIN-SUFFIX,apple.tv
 DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,beatsbydre.com
 
