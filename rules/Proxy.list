@@ -233,6 +233,19 @@ DOMAIN,meta-agents-apps.workers.dev
 DOMAIN-SUFFIX,llama.com
 DOMAIN,ai.developer.meta.com
 
+# ==================== Manus & Monica ====================
+# 核心主站与接口
+DOMAIN-SUFFIX,manus.im,AI
+DOMAIN-SUFFIX,manus.ai,AI
+DOMAIN-SUFFIX,monica.im,AI
+
+# 静态资源与云端沙盒（Manus 2.0 必须）
+DOMAIN-SUFFIX,manuscdn.com,AI
+DOMAIN-SUFFIX,manusvm.computer,AI
+DOMAIN-SUFFIX,manus.space,AI
+DOMAIN,d1oupeiobkpcny.cloudfront.net,AI
+
+
 # ========== 独立拆分项 ==========
 # 第三方人机验证
 DOMAIN-SUFFIX,hcaptcha.com
