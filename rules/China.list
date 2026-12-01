@@ -176,11 +176,3 @@ DOMAIN-SUFFIX,didiglobal.com
 DOMAIN-SUFFIX,12306.cn
 DOMAIN-SUFFIX,95306.cn
 
-# ==================== manus ===========
-DOMAIN-SUFFIX,manus.im,AI
-DOMAIN-SUFFIX,manus.ai,AI
-DOMAIN-SUFFIX,manusvm.computer,AI
-DOMAIN-SUFFIX,manus.space,AI
-DOMAIN-KEYWORD,manus,AI
-DOMAIN-SUFFIX,monica.im,AI
-
