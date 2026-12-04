@@ -2,7 +2,6 @@
 # --- 主域名 ---
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weixin.com
-DOMAIN-SUFFIX,weixin.qq.com
 DOMAIN-SUFFIX,wechatos.net
 DOMAIN-SUFFIX,wechatlegal.net
 
