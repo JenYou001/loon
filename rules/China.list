@@ -147,12 +147,18 @@ DOMAIN-SUFFIX,geevisit.com
 DOMAIN-SUFFIX,gsensebot.com
 
 # ==================== 拼多多 ====================
+# 核心主站、移动端接口与长连接
 DOMAIN-SUFFIX,pinduoduo.com
 DOMAIN-SUFFIX,yangkeduo.com
-DOMAIN-SUFFIX,ddurl.to
+DOMAIN-SUFFIX,pinduoduo.net
+
+# 图片、音视频与静态资源 CDN
 DOMAIN-SUFFIX,pddpic.com
 DOMAIN-SUFFIX,pddcdn.com
 DOMAIN-SUFFIX,pddugc.com
+
+# 关联业务与底层通信（多多买菜、商家IM、底层接口）
+DOMAIN-SUFFIX,duoduomaicai.com
 DOMAIN-SUFFIX,pddim.com
 DOMAIN-SUFFIX,hutaojie.com
 
