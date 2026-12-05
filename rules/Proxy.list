@@ -1,36 +1,36 @@
+# ========== 独立拆分项（通用人机验证 / 支付 / 基础组件） ==========
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,gravatar.com
+DOMAIN-SUFFIX,sentry.io
+DOMAIN-SUFFIX,fastly.net
+
 # ========== AdGuard ==========
-# 主域名与官网
 DOMAIN-SUFFIX,adguard.com
 DOMAIN-SUFFIX,adguard.info
-# DNS 与 VPN
 DOMAIN-SUFFIX,adguard-dns.com
 DOMAIN-SUFFIX,adguard-dns.io
 DOMAIN-SUFFIX,adguard-vpn.com
-# 账号
 DOMAIN-SUFFIX,adguard.org
 DOMAIN-SUFFIX,adguardaccount.com
-# CDN
 DOMAIN-SUFFIX,adguardcdn.com
 DOMAIN-SUFFIX,adtidy.org
 
 # ========== Google ==========
-# 主域名
 DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,google.jp
 DOMAIN-SUFFIX,google.co.jp
 DOMAIN-SUFFIX,gmail.com
 DOMAIN-SUFFIX,googlemail.com
-# API
 DOMAIN-SUFFIX,googleapis.com
-# CDN / 静态
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,googleusercontent.com
-# 视频
 DOMAIN-SUFFIX,googlevideo.com
-# 短链
 DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,g.page
-# 其他与开发者
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,gvt0.com
 DOMAIN-SUFFIX,gvt1.com
@@ -41,45 +41,33 @@ DOMAIN-SUFFIX,withgoogle.com
 DOMAIN-SUFFIX,google.dev
 
 # ========== YouTube ==========
-# 主域名
 DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,youtube.jp
 DOMAIN-SUFFIX,youtube-nocookie.com
-# 短链
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,yt.be
-# CDN
 DOMAIN-SUFFIX,ytimg.com
-# 教育 / 儿童
 DOMAIN-SUFFIX,youtubeeducation.com
 DOMAIN-SUFFIX,youtubekids.com
 
 # ========== DuckDuckGo ==========
-# 主域名
 DOMAIN-SUFFIX,duckduckgo.com
 DOMAIN-SUFFIX,duckduckgo.org
-# 短链
 DOMAIN-SUFFIX,duck.com
 DOMAIN-SUFFIX,duck.co
 DOMAIN-SUFFIX,ddg.co
 DOMAIN-SUFFIX,ddg.gg
-# AI
 DOMAIN-SUFFIX,duck.ai
 
 # ========== Brave ==========
-# 主域名
 DOMAIN-SUFFIX,brave.com
-# 软件与帮助中心
 DOMAIN-SUFFIX,bravesoftware.com
 DOMAIN-SUFFIX,brave.software
 DOMAIN-SUFFIX,brave.app
-# CDN
 DOMAIN-SUFFIX,bravecdn.com
 
 # ========== Duolingo ==========
-# 主域名
 DOMAIN-SUFFIX,duolingo.com
-# CDN (CloudFront)
 DOMAIN,d35aaqx5ub95lt.cloudfront.net
 DOMAIN,d1vq87e9lcf771.cloudfront.net
 DOMAIN,d2pur3iezf4d1j.cloudfront.net
@@ -90,26 +78,19 @@ DOMAIN,d1b8nqdff6d679.cloudfront.net
 DOMAIN,dyvwhs7jlfw68.cloudfront.net
 
 # ========== Telegram ==========
-# 主域名
 DOMAIN-SUFFIX,telegram.org
 DOMAIN-SUFFIX,telegram.me
-# 短链
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tx.me
-# 文章
 DOMAIN-SUFFIX,telegra.ph
 DOMAIN-SUFFIX,legra.ph
-# CDN
 DOMAIN-SUFFIX,telegram-cdn.org
 DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,telegramdownload.com
-# 桌面端
 DOMAIN-SUFFIX,tdesktop.com
-# TON
 DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,toncenter.com
-# 其他
 DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,telesco.pe
 DOMAIN-SUFFIX,telega.one
@@ -120,7 +101,6 @@ DOMAIN-SUFFIX,tg.dev
 DOMAIN-SUFFIX,comments.app
 DOMAIN-SUFFIX,usercontent.dev
 DOMAIN-SUFFIX,quiz.directory
-# IP
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,91.108.4.0/22,no-resolve
 IP-CIDR,91.108.8.0/22,no-resolve
@@ -132,120 +112,80 @@ IP-CIDR,149.154.160.0/20,no-resolve
 IP-CIDR,185.76.151.0/24,no-resolve
 IP-CIDR,95.161.64.0/20,no-resolve
 IP-CIDR,109.239.140.0/24,no-resolve
-IP-CIDR,139.59.210.98/32,no-resolve
-IP-CIDR,196.55.216.167/32,no-resolve
 IP-CIDR,5.28.192.0/18,no-resolve
+IP-CIDR6,2001:b28:f23d::/48,no-resolve
+IP-CIDR6,2001:b28:f23f::/48,no-resolve
+IP-CIDR6,2001:67c:4e8::/48,no-resolve
 
 # ========== X / Twitter / Grok ==========
-# 主域名
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,twitter.com
-# 短链
 DOMAIN-SUFFIX,t.co
-# CDN
 DOMAIN-SUFFIX,twimg.com
 DOMAIN-SUFFIX,twvid.com
-# API / 其他
 DOMAIN-SUFFIX,twttr.com
 DOMAIN-SUFFIX,twttr.net
 DOMAIN-SUFFIX,twtrdns.net
 DOMAIN-SUFFIX,twitteroauth.com
-# Grok & xAI（已补充 x.ai）
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,x.ai
 
 # ========== GitHub ==========
-# 主域名
 DOMAIN-SUFFIX,github.com
-# CDN
 DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,githubassets.com
-# Pages
 DOMAIN-SUFFIX,github.io
-# 开发与依赖
 DOMAIN-SUFFIX,github.dev
 DOMAIN-SUFFIX,dependabot.com
-# 社区与状态
-DOMAIN-SUFFIX,githubcommunity.com
 DOMAIN-SUFFIX,githubstatus.com
-# App
 DOMAIN-SUFFIX,githubapp.com
-# Copilot
 DOMAIN-SUFFIX,githubcopilot.com
-# 容器
 DOMAIN-SUFFIX,ghcr.io
-# 短链
 DOMAIN-SUFFIX,gh.io
 DOMAIN-SUFFIX,git.io
 
 # ========== Reddit ==========
-# 主域名
 DOMAIN-SUFFIX,reddit.com
-# CDN
 DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,redditmedia.com
-# 短链
 DOMAIN-SUFFIX,redd.it
-# 帮助
 DOMAIN-SUFFIX,reddithelp.com
 
 # ========== Spotify ==========
-# 主域名
 DOMAIN-SUFFIX,spotify.com
 DOMAIN-SUFFIX,spotify.jp
-# CDN 与音频流兜底
 DOMAIN-SUFFIX,scdn.co
 DOMAIN-SUFFIX,pscdn.co
 DOMAIN-SUFFIX,spotifycdn.com
 DOMAIN-SUFFIX,spotifycdn.net
-DOMAIN-KEYWORD,spotify
-# 短链与跳转
 DOMAIN-SUFFIX,spoti.fi
 DOMAIN-SUFFIX,spotify.link
 DOMAIN-SUFFIX,byspotify.com
 DOMAIN-SUFFIX,tospotify.com
-# 开发者
 DOMAIN-SUFFIX,spotify.dev
 
-# ========== Meta AI + Muse 全量 ==========
-# 主站
+# ========== Meta AI + Muse ==========
 DOMAIN-SUFFIX,meta.ai
-DOMAIN-SUFFIX,muse.ai
-DOMAIN-SUFFIX,museai.com
-# 认证 / 登录
 DOMAIN-SUFFIX,meta.com
-# VM（Muse 专属）
 DOMAIN-SUFFIX,metaaivm.com
-# CDN / 用户内容（已补充 fbcdn 与 fbsbx）
 DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,ecto1usercontent.com
 DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,fbsbx.com
-# 原生 App 隐私网关
 DOMAIN-SUFFIX,atmeta.com
 DOMAIN,meta.privacy-gateway.cloudflare.com
 DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
 DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
 DOMAIN,meta-ohttp-config-prod.fastly-edge.com
-# Agent Apps（Muse 专属）
 DOMAIN,meta-agents-apps.workers.dev
-# 开发者 / Llama
 DOMAIN-SUFFIX,llama.com
 DOMAIN,ai.developer.meta.com
 
 # ==================== Manus & Monica ====================
-# 核心主站与接口
-DOMAIN-SUFFIX,manus.im,AI
-DOMAIN-SUFFIX,manus.ai,AI
-DOMAIN-SUFFIX,monica.im,AI
-
-# 静态资源与云端沙盒（Manus 2.0 必须）
-DOMAIN-SUFFIX,manuscdn.com,AI
-DOMAIN-SUFFIX,manusvm.computer,AI
-DOMAIN-SUFFIX,manus.space,AI
-DOMAIN,d1oupeiobkpcny.cloudfront.net,AI
-
-
-# ========== 独立拆分项 ==========
-# 第三方人机验证
-DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,manus.ai
+DOMAIN-SUFFIX,monica.im
+DOMAIN-SUFFIX,manuscdn.com
+DOMAIN-SUFFIX,manusvm.computer
+DOMAIN-SUFFIX,manus.space
+DOMAIN,d1oupeiobkpcny.cloudfront.net
