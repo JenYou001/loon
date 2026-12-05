@@ -1,21 +1,27 @@
 # =====================================================================
-# 终极零重复版：公共基础设施置顶 + 8大核心 App 纯净分流规则集
-# 实时对标：blackmatrix7 / Loon 官方分流规则库
+# 终极纯净极简版：公共基础设施置顶 + 8大核心 App 核心分流规则集
+# 特性：100% 现网活跃 · 零重复 · 已剔除 PCDN 节点与统计追踪埋点
 # =====================================================================
 
 # ==================== [公共模块] 全网通用基础设施（定位/验证码/实名） ====================
 # --- 1. 地图与定位导航（高德 / 腾讯 / 百度） ---
 DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,amapauto.com
 DOMAIN-SUFFIX,autonavi.com
+DOMAIN-SUFFIX,gaode.com
 DOMAIN-SUFFIX,map.qq.com
+DOMAIN-SUFFIX,lbs.gtimg.com
 DOMAIN-SUFFIX,map.baidu.com
+DOMAIN-SUFFIX,bdimg.com
 
-# --- 2. 行为验证码（极验 / 网易易盾 / 腾讯防水墙） ---
+# --- 2. 行为验证码（极验主备容灾 / 网易易盾 / 腾讯防水墙） ---
 DOMAIN-SUFFIX,geetest.com
 DOMAIN-SUFFIX,geevisit.com
 DOMAIN-SUFFIX,gsensebot.com
 DOMAIN-SUFFIX,dun.163.com
+DOMAIN-SUFFIX,163yun.com
 DOMAIN,captcha.qq.com
+DOMAIN-SUFFIX,captcha.gtimg.com
 
 # --- 3. 国家级实名认证（公安部 CTID，用于 12306/微信/支付宝/滴滴核验） ---
 DOMAIN-SUFFIX,ctid.com.cn
@@ -29,18 +35,24 @@ DOMAIN-SUFFIX,wx.qq.com
 DOMAIN-SUFFIX,wechat.org
 DOMAIN-SUFFIX,wechatos.net
 DOMAIN-SUFFIX,wechatlegal.net
-DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
+DOMAIN,dl.wechat.com
 DOMAIN,wup.imtt.qq.com
 DOMAIN,weixin110.qq.com
 DOMAIN,dldir1.qq.com
-DOMAIN,btrace.qq.com
 DOMAIN,vweixinf.tc.qq.com
 DOMAIN,vweixinthumb.tc.qq.com
+DOMAIN,szextshort.weixin.qq.com
+DOMAIN,szshort.weixin.qq.com
+DOMAIN,szminorshort.weixin.qq.com
+DOMAIN,sgfindershort.wechat.com
+DOMAIN,sgminorshort.wechat.com
+DOMAIN,sgshort.wechat.com
 
 # --- CDN、图片与视频号资源 ---
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,wx.gtimg.com
 
 # --- 小程序生态与云开发 ---
 DOMAIN-SUFFIX,servicewechat.com
@@ -64,30 +76,34 @@ IP-CIDR,129.226.3.47/32,no-resolve
 IP-CIDR,129.226.107.244/32,no-resolve
 
 # ==================== 2. 哔哩哔哩（Bilibili） ====================
-# --- 主站与 API ---
+# --- 主站、API 与游戏 ---
 DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,bilibili.cn
 DOMAIN-SUFFIX,biliapi.com
 DOMAIN-SUFFIX,biliapi.net
 DOMAIN-SUFFIX,biliintl.com
+DOMAIN-SUFFIX,biligame.com
+DOMAIN-SUFFIX,biligame.net
+DOMAIN-SUFFIX,biligame.co
 
 # --- 静态资源与图片 CDN ---
 DOMAIN-SUFFIX,hdslb.com
 DOMAIN-SUFFIX,hdslb.net
 DOMAIN-SUFFIX,biliimg.com
 DOMAIN-SUFFIX,bilicdn1.com
+DOMAIN-SUFFIX,bilicdn2.com
+DOMAIN-SUFFIX,bilicdn3.com
+DOMAIN-SUFFIX,bilicdn4.com
+DOMAIN-SUFFIX,bilicdn5.com
 
-# --- 音视频流媒体 CDN ---
+# --- 纯净音视频流媒体 CDN ---
 DOMAIN-SUFFIX,acgvideo.com
 DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bilivideo.net
 DOMAIN-SUFFIX,bilivideo.xyz
 
-# --- 游戏、支付与短链 ---
-DOMAIN-SUFFIX,biligame.com
-DOMAIN-SUFFIX,biligame.net
-DOMAIN-SUFFIX,biligame.co
+# --- 支付与短链 ---
 DOMAIN-SUFFIX,bilipay.com
 DOMAIN-SUFFIX,bilibilipay.com
 DOMAIN-SUFFIX,bilibilipay.cn
@@ -95,13 +111,17 @@ DOMAIN-SUFFIX,b23.tv
 DOMAIN-SUFFIX,bili2233.cn
 
 # ==================== 3. 淘宝 / 天猫 / 支付宝 / 闲鱼 / 钉钉（阿里系 App） ====================
-# --- 电商主站与 API ---
+# --- 电商与本地业务主站 ---
 DOMAIN-SUFFIX,alibaba.com
+DOMAIN-SUFFIX,alibaba-inc.com
 DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,taobao.org
 DOMAIN-SUFFIX,tmall.com
 DOMAIN-SUFFIX,tmall.hk
 DOMAIN-SUFFIX,1688.com
+DOMAIN-SUFFIX,taopiaopiao.com
+DOMAIN-SUFFIX,fliggy.com
+DOMAIN-SUFFIX,alitrip.com
 
 # --- 静态资源与图片 CDN ---
 DOMAIN-SUFFIX,taobaocdn.com
@@ -113,16 +133,17 @@ DOMAIN-SUFFIX,alicloudccp.com
 DOMAIN,g.alicdn.com
 DOMAIN,img.alicdn.com
 DOMAIN,gw.alicdn.com
+DOMAIN,aeis.alicdn.com
+DOMAIN,fourier.taobao.com
 
-# --- 唤起跳转、风控、实人认证与短链 ---
+# --- 唤起跳转、实人认证与短链 ---
 DOMAIN-SUFFIX,alimama.com
 DOMAIN-SUFFIX,aliapp.com
 DOMAIN-SUFFIX,aliapp.org
-DOMAIN-SUFFIX,mmstat.com
 DOMAIN-SUFFIX,tb.cn
 DOMAIN,cloudauth.aliyuncs.com
 
-# --- 菜鸟物流 & 内嵌饿了么本地生活 ---
+# --- 菜鸟物流 & 饿了么 ---
 DOMAIN-SUFFIX,cainiao.com
 DOMAIN-SUFFIX,cainiao.com.cn
 DOMAIN-SUFFIX,ele.me
@@ -136,38 +157,50 @@ DOMAIN-SUFFIX,alipay-eco.com
 DOMAIN-SUFFIX,antgroup.com
 DOMAIN-SUFFIX,antfin.com
 DOMAIN-SUFFIX,antfin-inc.com
+DOMAIN-SUFFIX,zmxy.com.cn
 
 # --- 闲鱼 & 钉钉 ---
 DOMAIN-SUFFIX,goofish.com
 DOMAIN-SUFFIX,dingtalk.com
+DOMAIN-SUFFIX,dingtalkapps.com
 
 # ==================== 4. 京东（JD） ====================
-# --- 电商主站与 API ---
+# --- 电商主站与云接口 ---
 DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,jd.cn
+DOMAIN-SUFFIX,jd.com.cn
 DOMAIN-SUFFIX,jingdong.com
 DOMAIN-SUFFIX,360buy.com
+DOMAIN-SUFFIX,360buy.cn
+DOMAIN-SUFFIX,360buy.com.cn
 DOMAIN-SUFFIX,jd-app.com
 DOMAIN-SUFFIX,jd.hk
 DOMAIN-SUFFIX,jingxi.com
+DOMAIN-SUFFIX,jdcloud.com
+DOMAIN-SUFFIX,jcloud.com
 
 # --- 静态资源与商品图 CDN ---
 DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,jdcache.com
 DOMAIN-SUFFIX,jdcdn.com
+DOMAIN-SUFFIX,jdimg.com
+DOMAIN-SUFFIX,jcloudcs.com
+DOMAIN-SUFFIX,jdcloud-oss.com
+DOMAIN-SUFFIX,jdcloudstatic.com
 
 # --- 视频与直播流 CDN ---
 DOMAIN-SUFFIX,jcloudvideo.com
 DOMAIN-SUFFIX,jcloudlive.com
 
-# --- 健康检查与短链 ---
-DOMAIN-SUFFIX,jddebug.com
+# --- 短链 ---
 DOMAIN-SUFFIX,3.cn
 
-# --- 支付（含网银在线）、物流、到家与独立子业务 ---
+# --- 支付、金融白条、物流、到家与子业务 ---
 DOMAIN-SUFFIX,jdpay.com
 DOMAIN-SUFFIX,wangyin.com
 DOMAIN-SUFFIX,chinabank.com.cn
+DOMAIN-SUFFIX,baitiao.com
+DOMAIN-SUFFIX,jdfinance.com
 DOMAIN-SUFFIX,jdl.com
 DOMAIN-SUFFIX,jdl.cn
 DOMAIN-SUFFIX,jdwl.com
@@ -177,6 +210,10 @@ DOMAIN-SUFFIX,yiyaojd.com
 DOMAIN-SUFFIX,7fresh.com
 DOMAIN-SUFFIX,paipai.com
 
+# --- 京东自研 HTTPDNS 机房 ASN 兜底（防止 App 绕过域名分流） ---
+IP-ASN,138169,no-resolve
+IP-ASN,45062,no-resolve
+
 # ==================== 5. 拼多多（Pinduoduo） ====================
 # --- 主站与核心接口 ---
 DOMAIN-SUFFIX,pinduoduo.com
@@ -185,6 +222,7 @@ DOMAIN-SUFFIX,pinduoduo.net
 DOMAIN-SUFFIX,yangkeduo.com
 DOMAIN-SUFFIX,yangkeduo.net
 DOMAIN-SUFFIX,pdd.cn
+DOMAIN-SUFFIX,temu.com
 
 # --- 图片与音视频 CDN ---
 DOMAIN-SUFFIX,pddpic.com
@@ -203,6 +241,7 @@ DOMAIN-SUFFIX,didichuxing.com
 DOMAIN-SUFFIX,didialift.com
 DOMAIN-SUFFIX,udache.com
 DOMAIN-SUFFIX,didiglobal.com
+DOMAIN-SUFFIX,didiauto.com
 
 # --- 静态资源 CDN ---
 DOMAIN-SUFFIX,didistatic.com
@@ -222,7 +261,6 @@ DOMAIN-SUFFIX,bosszhipin.com
 
 # --- 关联子业务 ---
 DOMAIN-SUFFIX,dianzhangzhipin.com
-DOMAIN-SUFFIX,weizhipin.com
 DOMAIN-SUFFIX,kanzhun.com
 
 # ==================== 8. 铁路12306 ====================
@@ -233,3 +271,4 @@ DOMAIN-SUFFIX,95306.cn
 # --- 银联支付网关 ---
 DOMAIN-SUFFIX,95516.com
 DOMAIN-SUFFIX,unionpay.com
+DOMAIN-SUFFIX,unionpaysecure.com
