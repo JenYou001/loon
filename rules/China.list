@@ -1,15 +1,27 @@
+# ==================== 公共基础设施 & 第三方组件 ====================
+# --- 极验验证码（全网通用风控） ---
+DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,geevisit.com
+DOMAIN-SUFFIX,gsensebot.com
+
+# --- 百度地图（App内置定位依赖） ---
+DOMAIN-SUFFIX,map.baidu.com
+DOMAIN-SUFFIX,bdimg.com
+
 # ==================== 微信 / 腾讯 ====================
-# --- 主域名 ---
+# --- 主域名 & 核心接口 ---
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weixin.com
-DOMAIN-SUFFIX,weixin.qq.com
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,tencent.com
 DOMAIN-SUFFIX,wechatos.net
 DOMAIN-SUFFIX,wechatlegal.net
 
-# --- CDN & 图片 ---
+# --- CDN & 云存储（朋友圈/小程序资源） ---
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,myqcloud.com
 
 # --- 支付 ---
 DOMAIN-SUFFIX,tenpay.com
@@ -20,7 +32,7 @@ DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,weixinbridge.com
 DOMAIN-SUFFIX,weixinsxy.com
 
-# --- 登录 & 传输 ---
+# --- 登录 & 传输组件 ---
 DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
 DOMAIN,wup.imtt.qq.com
 
@@ -56,7 +68,7 @@ DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bilivideo.net
 DOMAIN-SUFFIX,bilivideo.xyz
-DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
+DOMAIN,upos-hz-mirrorakam.akamaized.net
 
 # ==================== 阿里系 ====================
 # --- 主域名 & API ---
@@ -66,6 +78,7 @@ DOMAIN-SUFFIX,alibaba.com.cn
 DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,taobao.cn
 DOMAIN-SUFFIX,taobao.com.cn
+DOMAIN-SUFFIX,taobao.org
 DOMAIN-SUFFIX,tmall.com
 DOMAIN-SUFFIX,tmall.cn
 DOMAIN-SUFFIX,tmall.hk
@@ -93,12 +106,13 @@ DOMAIN-SUFFIX,mmstat.com
 DOMAIN-SUFFIX,alipay.com
 DOMAIN-SUFFIX,alipay.cn
 DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,alipay-eco.com
 
-# ===== 闲鱼 =====
+# --- 闲鱼 ---
 DOMAIN-SUFFIX,goofish.com
 DOMAIN-SUFFIX,goofish.cn
 
-# ===== 高德 =====
+# --- 高德 ---
 DOMAIN-SUFFIX,amap.com
 DOMAIN-SUFFIX,autonavi.com
 
@@ -112,6 +126,11 @@ DOMAIN-SUFFIX,360buy.com
 DOMAIN-SUFFIX,360buy.cn
 DOMAIN-SUFFIX,360buy.com.cn
 DOMAIN-SUFFIX,jd-app.com
+DOMAIN-SUFFIX,jdx.com
+DOMAIN-SUFFIX,jd.hk
+DOMAIN-SUFFIX,yiyaojd.com
+DOMAIN-SUFFIX,7fresh.com
+DOMAIN-SUFFIX,paipai.com
 
 # --- 短链 ---
 DOMAIN-SUFFIX,3.cn
@@ -121,7 +140,12 @@ DOMAIN-SUFFIX,jdcache.com
 DOMAIN-SUFFIX,jdcdn.com
 DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,jdcloud.com
+DOMAIN-SUFFIX,jdcloud-oss.com
+DOMAIN-SUFFIX,jdcloud-api.com
 DOMAIN-SUFFIX,jcloud.com
+DOMAIN-SUFFIX,jcloudcs.com
+DOMAIN-SUFFIX,jcloudimg.com
+DOMAIN-SUFFIX,jcloud-cdn.com
 
 # --- 视频 & 直播 ---
 DOMAIN-SUFFIX,jcloudvideo.com
@@ -139,25 +163,13 @@ DOMAIN-SUFFIX,dianzhangzhipin.com
 DOMAIN-SUFFIX,weizhipin.com
 DOMAIN-SUFFIX,kanzhun.com
 
-DOMAIN-SUFFIX,map.baidu.com
-
-# --- 极验 ---
-DOMAIN-SUFFIX,geetest.com
-DOMAIN-SUFFIX,geevisit.com
-DOMAIN-SUFFIX,gsensebot.com
-
 # ==================== 拼多多 ====================
-# 核心主站、移动端接口与长连接
 DOMAIN-SUFFIX,pinduoduo.com
 DOMAIN-SUFFIX,yangkeduo.com
 DOMAIN-SUFFIX,pinduoduo.net
-
-# 图片、音视频与静态资源 CDN
 DOMAIN-SUFFIX,pddpic.com
 DOMAIN-SUFFIX,pddcdn.com
 DOMAIN-SUFFIX,pddugc.com
-
-# 关联业务与底层通信（多多买菜、商家IM、底层接口）
 DOMAIN-SUFFIX,duoduomaicai.com
 DOMAIN-SUFFIX,pddim.com
 DOMAIN-SUFFIX,hutaojie.com
@@ -181,4 +193,3 @@ DOMAIN-SUFFIX,didiglobal.com
 # ==================== 铁路12306 ====================
 DOMAIN-SUFFIX,12306.cn
 DOMAIN-SUFFIX,95306.cn
-
