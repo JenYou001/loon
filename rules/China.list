@@ -1,5 +1,5 @@
 # 终极封版（2026-12）：全网公共底座 + 8大核心 App 纯净国内直连规则集
-# 核验标准：物理结构归位 · 零防御废域 · 零广告追踪 · 适配私有 DoH
+# 核验标准：物理结构归位 · 零死域/误伤域 · 零广告追踪 · 适配私有 DoH
 # =====================================================================
 
 # ==================== [公共模块] 全网与集团通用基础设施 ====================
@@ -40,7 +40,6 @@ DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,weixin.qq.com
 DOMAIN-SUFFIX,wx.qq.com
 DOMAIN-SUFFIX,wechat.org
-DOMAIN-SUFFIX,wechatos.net
 DOMAIN-SUFFIX,wechatlegal.net
 DOMAIN,wup.imtt.qq.com
 DOMAIN,weixin110.qq.com
@@ -60,7 +59,7 @@ DOMAIN-SUFFIX,qcloud.la
 # --- 微信支付 ---
 DOMAIN-SUFFIX,tenpay.com
 DOMAIN-SUFFIX,wechatpay.com
-DOMAIN-SUFFIX,weixinpay.com
+DOMAIN-SUFFIX,wechatpay.cn
 
 # --- 微信底层长连接直连 IP（最后核验: 2026-12-06，建议每季度复核） ---
 IP-CIDR,101.32.104.4/32,no-resolve
@@ -105,7 +104,6 @@ DOMAIN-SUFFIX,bili2233.cn
 DOMAIN-SUFFIX,alibaba.com
 DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,tmall.com
-DOMAIN-SUFFIX,tmall.hk
 DOMAIN-SUFFIX,1688.com
 DOMAIN-SUFFIX,taopiaopiao.com
 DOMAIN-SUFFIX,fliggy.com
@@ -152,7 +150,6 @@ DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,jd.cn
 DOMAIN-SUFFIX,jingdong.com
 DOMAIN-SUFFIX,jd-app.com
-DOMAIN-SUFFIX,jd.hk
 DOMAIN-SUFFIX,jdcloud.com
 DOMAIN-SUFFIX,jcloud.com
 
@@ -167,7 +164,7 @@ DOMAIN-SUFFIX,jcloudvideo.com
 DOMAIN-SUFFIX,jcloudlive.com
 DOMAIN-SUFFIX,3.cn
 
-# --- 京东支付、金融、物流与即时零售/二手 ---
+# --- 京东支付、金融、物流与即时零售 ---
 DOMAIN-SUFFIX,jdpay.com
 DOMAIN-SUFFIX,wangyin.com
 DOMAIN-SUFFIX,baitiao.com
@@ -178,13 +175,10 @@ DOMAIN-SUFFIX,jdwl.com
 DOMAIN-SUFFIX,daojia.com
 DOMAIN-SUFFIX,jddj.com
 DOMAIN-SUFFIX,yiyaojd.com
-DOMAIN-SUFFIX,7fresh.com
-DOMAIN-SUFFIX,paipai.com
 
 # ==================== 5. 拼多多（Pinduoduo） ====================
 DOMAIN-SUFFIX,pinduoduo.com
 DOMAIN-SUFFIX,yangkeduo.com
-DOMAIN-SUFFIX,yangkeduo.net
 DOMAIN-SUFFIX,pdd.cn
 
 DOMAIN-SUFFIX,pddpic.com
@@ -198,7 +192,6 @@ DOMAIN-SUFFIX,pddim.com
 # ==================== 6. 滴滴出行（DiDi） ====================
 DOMAIN-SUFFIX,didi.cn
 DOMAIN-SUFFIX,didichuxing.com
-DOMAIN-SUFFIX,udache.com
 DOMAIN-SUFFIX,didiauto.com
 DOMAIN-SUFFIX,didistatic.com
 DOMAIN-SUFFIX,huaxiaozhu.com
