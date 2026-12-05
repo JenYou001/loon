@@ -1,41 +1,23 @@
-# ============================================================
-# Apple Proxy Ruleset (Loon Optimized - 2026) [Part 1/3]
-# ============================================================
+# =====================================================================
+# Apple Proxy Ruleset (Loon - 2026-12) [美区账号专属 · 终极封版]
+# 核验标准：零废域 · 零云上贵州冗余 · 零CIDR重叠 · 全量 AS714
+# =====================================================================
 
-# --- Main, Account & Payment ---
+# --- 1. Main, Account & Storefront ---
 DOMAIN-SUFFIX,apple.com
-DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,apple.co
 DOMAIN-SUFFIX,appleid.com
-DOMAIN-SUFFIX,apple-pay.com
-DOMAIN-SUFFIX,apzones.com
+DOMAIN-SUFFIX,appstore.com
+DOMAIN-SUFFIX,appsto.re
 
-# --- iCloud, CloudKit & MapKit ---
+# --- 2. iCloud, CloudKit & MapKit ---
 DOMAIN-SUFFIX,icloud.com
-DOMAIN-SUFFIX,icloud.com.cn
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple-livephotoskit.com
 
-# --- CDN & Infrastructure ---
-DOMAIN-SUFFIX,cdn-apple.com
-DOMAIN-SUFFIX,mzstatic.com
-DOMAIN-SUFFIX,aaplimg.com
-DOMAIN-SUFFIX,apple-dns.net
-DOMAIN-SUFFIX,apple-support.akadns.net
-DOMAIN,appldnld.apple.com.edgesuite.net
-
-# --- System Security & Private Relay ---
-DOMAIN,token.safebrowsing.apple
-DOMAIN,app-site-association.networking.apple
-DOMAIN,apple-relay.cloudflare.com
-DOMAIN,apple-relay.fastly-edge.com
-DOMAIN,cp4.cloudflare.com
-
-# --- App Store, Media & Services (Part 1) ---
-DOMAIN-SUFFIX,appstore.com
-DOMAIN-SUFFIX,appsto.re
+# --- 3. Media, Entertainment & Ecosystem ---
 DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,applemusic.com
 DOMAIN-SUFFIX,apple.news
@@ -43,14 +25,38 @@ DOMAIN-SUFFIX,apple.tv
 DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,beatsbydre.com
 
-# --- Enterprise, Education & Legacy ---
+# --- 4. .apple TLD (Safe Browsing / DoH / Relay / Maps) ---
+DOMAIN-SUFFIX,apple
+
+# --- 5. CDN & Core Infrastructure ---
+DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,apple-dns.net
+
+# --- 6. Private Relay (第三方托管边缘) ---
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,cp4.cloudflare.com
+
+# --- 7. Developer & Legacy ---
+DOMAIN-SUFFIX,swift.org
 DOMAIN,upload.appleschoolcontent.com
 DOMAIN,icons.axm-usercontent-apple.com
 DOMAIN-SUFFIX,me.com
 DOMAIN-SUFFIX,mac.com
 
-# --- IP-CIDR & IP-CIDR6 (Core AS714) ---
+# --- 8. IP-CIDR (AS714 / AS6185) ---
 IP-CIDR,17.0.0.0/8,no-resolve
+IP-CIDR,63.92.224.0/19,no-resolve
+IP-CIDR,65.199.22.0/23,no-resolve
 IP-CIDR,139.178.128.0/18,no-resolve
 IP-CIDR,144.178.0.0/18,no-resolve
+IP-CIDR,192.35.50.0/24,no-resolve
+IP-CIDR,198.183.17.0/24,no-resolve
+IP-CIDR,205.180.175.0/24,no-resolve
 
+# --- 9. IP-CIDR6 (AS714) ---
+IP-CIDR6,2403:300::/32,no-resolve
+IP-CIDR6,2620:149::/32,no-resolve
+IP-CIDR6,2a01:b740::/32,no-resolve
