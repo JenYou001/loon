@@ -1,6 +1,6 @@
 # =====================================================================
-# 终极纯净极简版：公共基础设施置顶 + 8大核心 App 核心分流规则集
-# 特性：100% 现网活跃 · 零重复 · 已剔除 PCDN 节点与统计追踪埋点
+# 审定终版：公共基础设施置顶 + 8大核心 App 纯净分流规则集
+# 核验标准：二次实证确权 · 零重复冗余 · 无 PCDN · 无行为追踪埋点
 # =====================================================================
 
 # ==================== [公共模块] 全网通用基础设施（定位/验证码/实名） ====================
@@ -134,7 +134,6 @@ DOMAIN,g.alicdn.com
 DOMAIN,img.alicdn.com
 DOMAIN,gw.alicdn.com
 DOMAIN,aeis.alicdn.com
-DOMAIN,fourier.taobao.com
 
 # --- 唤起跳转、实人认证与短链 ---
 DOMAIN-SUFFIX,alimama.com
@@ -183,7 +182,6 @@ DOMAIN-SUFFIX,jcloud.com
 DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,jdcache.com
 DOMAIN-SUFFIX,jdcdn.com
-DOMAIN-SUFFIX,jdimg.com
 DOMAIN-SUFFIX,jcloudcs.com
 DOMAIN-SUFFIX,jdcloud-oss.com
 DOMAIN-SUFFIX,jdcloudstatic.com
