@@ -8,20 +8,19 @@ DOMAIN-SUFFIX,gsensebot.com
 DOMAIN-SUFFIX,map.baidu.com
 DOMAIN-SUFFIX,bdimg.com
 
-# ==================== 微信 / 腾讯 ====================
+
+# ==================== 微信 / 腾讯（仅保留微信生态核心） ====================
 # --- 主域名 & 核心接口 ---
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,qq.com
-DOMAIN-SUFFIX,tencent.com
 DOMAIN-SUFFIX,wechatos.net
 DOMAIN-SUFFIX,wechatlegal.net
 
-# --- CDN & 云存储（朋友圈/小程序资源） ---
+# --- CDN & 图片 ---
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,gtimg.com
-DOMAIN-SUFFIX,myqcloud.com
 
 # --- 支付 ---
 DOMAIN-SUFFIX,tenpay.com
