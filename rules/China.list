@@ -115,6 +115,10 @@ DOMAIN-SUFFIX,goofish.cn
 DOMAIN-SUFFIX,amap.com
 DOMAIN-SUFFIX,autonavi.com
 
+# --- 高德 ---
+DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,autonavi.com
+
 # ==================== 京东 ====================
 # --- 主域名 & API ---
 DOMAIN-SUFFIX,jd.com
