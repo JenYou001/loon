@@ -110,13 +110,14 @@ DOMAIN-SUFFIX,1688.com
 DOMAIN-SUFFIX,taopiaopiao.com
 DOMAIN-SUFFIX,fliggy.com
 
-# --- 阿里通用静态资源与图片 CDN ---
+# --- 阿里通用静态资源、图片 CDN 与 OSS 存储 ---
 DOMAIN-SUFFIX,taobaocdn.com
 DOMAIN-SUFFIX,tbcdn.com
 DOMAIN-SUFFIX,tbcdn.cn
 DOMAIN-SUFFIX,aliimg.com
 DOMAIN-SUFFIX,alibabausercontent.com
 DOMAIN-SUFFIX,alicloudccp.com
+DOMAIN-SUFFIX,aliyuncs.com
 DOMAIN,g.alicdn.com
 DOMAIN,img.alicdn.com
 DOMAIN,gw.alicdn.com
@@ -125,7 +126,6 @@ DOMAIN,aeis.alicdn.com
 DOMAIN-SUFFIX,aliapp.com
 DOMAIN-SUFFIX,aliapp.org
 DOMAIN-SUFFIX,tb.cn
-DOMAIN,cloudauth.aliyuncs.com
 
 # --- 菜鸟物流 & 饿了么 ---
 DOMAIN-SUFFIX,cainiao.com
