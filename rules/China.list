@@ -1,5 +1,5 @@
 # 零冗余终极定稿版（2026-12）：全网公共底座 + 8大核心 App 纯净国内直连规则集
-# 核验标准：100%现役活跃域 · 零死域/空匹配 · 零广告追踪 · 适配私有 DoH
+# 核验标准：100%现役实锤活跃域 · 零空匹配/猜测变体 · 零广告追踪 · 适配私有 DoH
 # =====================================================================
 
 # ==================== [公共模块] 全网与集团通用基础设施 ====================
@@ -27,19 +27,20 @@ DOMAIN-SUFFIX,95516.com
 DOMAIN-SUFFIX,unionpay.com
 DOMAIN-SUFFIX,unionpaysecure.com
 
-# --- 5. 腾讯集团通用 CDN 与下载分发（含微信及小程序静态组件） ---
+# --- 5. 集团通用 CDN、OSS 存储与下载分发（保障买家秀/小程序图片加载） ---
 DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,aliyuncs.com
 DOMAIN,dldir1.qq.com
 
 # ==================== 1. 微信（WeChat） ====================
-# --- 核心通信、视频号与服务端 ---
+# --- 核心通信、视频号与服务端（已剔除 wxs.qq.com 广告域） ---
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,weixin.qq.com
 DOMAIN-SUFFIX,wx.qq.com
-DOMAIN-SUFFIX,wxs.qq.com
 DOMAIN-SUFFIX,wechatlegal.net
 DOMAIN-SUFFIX,video.qq.com
+DOMAIN-SUFFIX,url.cn
 DOMAIN,wup.imtt.qq.com
 DOMAIN,weixin110.qq.com
 DOMAIN,vweixinf.tc.qq.com
@@ -67,7 +68,6 @@ DOMAIN-SUFFIX,bilibili.cn
 DOMAIN-SUFFIX,biliapi.com
 DOMAIN-SUFFIX,biliapi.net
 DOMAIN-SUFFIX,biligame.com
-DOMAIN-SUFFIX,biligame.net
 
 DOMAIN-SUFFIX,hdslb.com
 DOMAIN-SUFFIX,hdslb.net
@@ -98,15 +98,15 @@ DOMAIN-SUFFIX,1688.com
 DOMAIN-SUFFIX,taopiaopiao.com
 DOMAIN-SUFFIX,fliggy.com
 
-# --- 阿里通用静态资源、图片 CDN 与 OSS 存储 ---
+# --- 阿里通用静态资源与 CDN（含阿里云 CDN CNAME 核心调度域） ---
 DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,alikunlun.com
 DOMAIN-SUFFIX,taobaocdn.com
 DOMAIN-SUFFIX,tbcdn.com
 DOMAIN-SUFFIX,tbcdn.cn
 DOMAIN-SUFFIX,aliimg.com
 DOMAIN-SUFFIX,alibabausercontent.com
 DOMAIN-SUFFIX,alicloudccp.com
-DOMAIN-SUFFIX,aliyuncs.com
 
 DOMAIN-SUFFIX,aliapp.com
 DOMAIN-SUFFIX,aliapp.org
@@ -121,7 +121,6 @@ DOMAIN-SUFFIX,elemecdn.com
 DOMAIN-SUFFIX,alipay.com
 DOMAIN-SUFFIX,alipay.cn
 DOMAIN-SUFFIX,alipayobjects.com
-DOMAIN-SUFFIX,alipay-eco.com
 DOMAIN-SUFFIX,antgroup.com
 DOMAIN-SUFFIX,antfin.com
 DOMAIN-SUFFIX,zmxy.com.cn
@@ -129,18 +128,18 @@ DOMAIN-SUFFIX,zmxy.com.cn
 # --- 闲鱼 & 钉钉 ---
 DOMAIN-SUFFIX,goofish.com
 DOMAIN-SUFFIX,dingtalk.com
+DOMAIN-SUFFIX,dingtalk.cn
 DOMAIN-SUFFIX,dingtalkapps.com
 
 # ==================== 4. 京东（JD） ====================
 DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,jd.cn
+DOMAIN-SUFFIX,jd.hk
 DOMAIN-SUFFIX,jingdong.com
-DOMAIN-SUFFIX,jd-app.com
-DOMAIN-SUFFIX,jdcloud.com
-DOMAIN-SUFFIX,jcloud.com
-DOMAIN-SUFFIX,360buy.com
 
-# --- 京东现役图片与静态资源 CDN ---
+# --- 京东现役图片、视频流与静态资源 CDN ---
+DOMAIN,img.300hu.com
+DOMAIN,jvod.300hu.com
 DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,jdcache.com
 DOMAIN-SUFFIX,jdcdn.com
@@ -198,3 +197,4 @@ DOMAIN-SUFFIX,kanzhun.com
 # ==================== 8. 铁路12306 & 95306 ====================
 DOMAIN-SUFFIX,12306.cn
 DOMAIN-SUFFIX,95306.cn
+DOMAIN-SUFFIX,rails.com.cn
