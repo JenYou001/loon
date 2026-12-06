@@ -1,5 +1,5 @@
-# 终极封版（2026-12）：全网公共底座 + 8大核心 App 纯净国内直连规则集
-# 核验标准：物理结构归位 · 零死域/误伤域 · 零广告追踪 · 适配私有 DoH
+# 零冗余终极定稿版（2026-12）：全网公共底座 + 8大核心 App 纯净国内直连规则集
+# 核验标准：100%现役活跃域 · 零死域/空匹配 · 零广告追踪 · 适配私有 DoH
 # =====================================================================
 
 # ==================== [公共模块] 全网与集团通用基础设施 ====================
@@ -9,7 +9,6 @@ DOMAIN-SUFFIX,amapauto.com
 DOMAIN-SUFFIX,autonavi.com
 DOMAIN-SUFFIX,gaode.com
 DOMAIN-SUFFIX,map.qq.com
-DOMAIN-SUFFIX,lbs.gtimg.com
 DOMAIN-SUFFIX,map.baidu.com
 DOMAIN-SUFFIX,map.bdimg.com
 
@@ -19,7 +18,6 @@ DOMAIN-SUFFIX,geevisit.com
 DOMAIN-SUFFIX,dun.163.com
 DOMAIN-SUFFIX,163yun.com
 DOMAIN,captcha.qq.com
-DOMAIN-SUFFIX,captcha.gtimg.com
 
 # --- 3. 国家级实名认证（公安部 CTID） ---
 DOMAIN-SUFFIX,ctid.com.cn
@@ -29,48 +27,39 @@ DOMAIN-SUFFIX,95516.com
 DOMAIN-SUFFIX,unionpay.com
 DOMAIN-SUFFIX,unionpaysecure.com
 
-# --- 5. 腾讯集团通用 CDN 与下载分发（服务微信及腾讯系基础组件） ---
+# --- 5. 腾讯集团通用 CDN 与下载分发（含微信及小程序静态组件） ---
 DOMAIN-SUFFIX,gtimg.com
 DOMAIN,dldir1.qq.com
 
 # ==================== 1. 微信（WeChat） ====================
-# --- 核心通信与长连接 ---
+# --- 核心通信、视频号与服务端 ---
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,weixin.qq.com
 DOMAIN-SUFFIX,wx.qq.com
-DOMAIN-SUFFIX,wechat.org
+DOMAIN-SUFFIX,wxs.qq.com
 DOMAIN-SUFFIX,wechatlegal.net
+DOMAIN-SUFFIX,video.qq.com
 DOMAIN,wup.imtt.qq.com
 DOMAIN,weixin110.qq.com
 DOMAIN,vweixinf.tc.qq.com
 DOMAIN,vweixinthumb.tc.qq.com
-DOMAIN-SUFFIX,finder.video.qq.com
 
 # --- 微信头像与图片资源 ---
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qlogo.cn
 
-# --- 小程序生态与云开发 ---
+# --- 小程序生态与资源库 ---
 DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,weixinbridge.com
+DOMAIN-SUFFIX,wxapp.tc.qq.com
+DOMAIN-SUFFIX,res.wx.qq.com
 DOMAIN-SUFFIX,qcloud.la
 
 # --- 微信支付 ---
 DOMAIN-SUFFIX,tenpay.com
 DOMAIN-SUFFIX,wechatpay.com
 DOMAIN-SUFFIX,wechatpay.cn
-
-# --- 微信底层长连接直连 IP（最后核验: 2026-12-06，建议每季度复核） ---
-IP-CIDR,101.32.104.4/32,no-resolve
-IP-CIDR,101.32.104.41/32,no-resolve
-IP-CIDR,101.32.104.56/32,no-resolve
-IP-CIDR,101.32.118.25/32,no-resolve
-IP-CIDR,101.32.133.16/32,no-resolve
-IP-CIDR,101.32.133.53/32,no-resolve
-IP-CIDR,101.32.133.209/32,no-resolve
-IP-CIDR,129.226.3.47/32,no-resolve
-IP-CIDR,129.226.107.244/32,no-resolve
 
 # ==================== 2. 哔哩哔哩（Bilibili） ====================
 DOMAIN-SUFFIX,bilibili.com
@@ -83,6 +72,7 @@ DOMAIN-SUFFIX,biligame.net
 DOMAIN-SUFFIX,hdslb.com
 DOMAIN-SUFFIX,hdslb.net
 DOMAIN-SUFFIX,biliimg.com
+DOMAIN-SUFFIX,im9.com
 DOMAIN-SUFFIX,bilicdn1.com
 DOMAIN-SUFFIX,bilicdn2.com
 DOMAIN-SUFFIX,bilicdn3.com
@@ -109,6 +99,7 @@ DOMAIN-SUFFIX,taopiaopiao.com
 DOMAIN-SUFFIX,fliggy.com
 
 # --- 阿里通用静态资源、图片 CDN 与 OSS 存储 ---
+DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,taobaocdn.com
 DOMAIN-SUFFIX,tbcdn.com
 DOMAIN-SUFFIX,tbcdn.cn
@@ -116,10 +107,6 @@ DOMAIN-SUFFIX,aliimg.com
 DOMAIN-SUFFIX,alibabausercontent.com
 DOMAIN-SUFFIX,alicloudccp.com
 DOMAIN-SUFFIX,aliyuncs.com
-DOMAIN,g.alicdn.com
-DOMAIN,img.alicdn.com
-DOMAIN,gw.alicdn.com
-DOMAIN,aeis.alicdn.com
 
 DOMAIN-SUFFIX,aliapp.com
 DOMAIN-SUFFIX,aliapp.org
@@ -133,7 +120,6 @@ DOMAIN-SUFFIX,elemecdn.com
 # --- 支付宝与蚂蚁集团 ---
 DOMAIN-SUFFIX,alipay.com
 DOMAIN-SUFFIX,alipay.cn
-DOMAIN-SUFFIX,alipay.com.cn
 DOMAIN-SUFFIX,alipayobjects.com
 DOMAIN-SUFFIX,alipay-eco.com
 DOMAIN-SUFFIX,antgroup.com
@@ -152,6 +138,7 @@ DOMAIN-SUFFIX,jingdong.com
 DOMAIN-SUFFIX,jd-app.com
 DOMAIN-SUFFIX,jdcloud.com
 DOMAIN-SUFFIX,jcloud.com
+DOMAIN-SUFFIX,360buy.com
 
 # --- 京东现役图片与静态资源 CDN ---
 DOMAIN-SUFFIX,360buyimg.com
@@ -166,7 +153,6 @@ DOMAIN-SUFFIX,3.cn
 
 # --- 京东支付、金融、物流与即时零售 ---
 DOMAIN-SUFFIX,jdpay.com
-DOMAIN-SUFFIX,wangyin.com
 DOMAIN-SUFFIX,baitiao.com
 DOMAIN-SUFFIX,jdfinance.com
 DOMAIN-SUFFIX,jdl.com
@@ -178,6 +164,7 @@ DOMAIN-SUFFIX,yiyaojd.com
 
 # ==================== 5. 拼多多（Pinduoduo） ====================
 DOMAIN-SUFFIX,pinduoduo.com
+DOMAIN-SUFFIX,pinduoduo.net
 DOMAIN-SUFFIX,yangkeduo.com
 DOMAIN-SUFFIX,pdd.cn
 
@@ -192,8 +179,11 @@ DOMAIN-SUFFIX,pddim.com
 # ==================== 6. 滴滴出行（DiDi） ====================
 DOMAIN-SUFFIX,didi.cn
 DOMAIN-SUFFIX,didichuxing.com
+DOMAIN-SUFFIX,didiglobal.com
+DOMAIN-SUFFIX,didialift.com
 DOMAIN-SUFFIX,didiauto.com
 DOMAIN-SUFFIX,didistatic.com
+DOMAIN-SUFFIX,udache.com
 DOMAIN-SUFFIX,huaxiaozhu.com
 DOMAIN-SUFFIX,qingju.cn
 DOMAIN-SUFFIX,xiaojukeji.com
@@ -205,6 +195,6 @@ DOMAIN-SUFFIX,bosszhipin.com
 DOMAIN-SUFFIX,dianzhangzhipin.com
 DOMAIN-SUFFIX,kanzhun.com
 
-# ==================== 8. 铁路12306 ====================
+# ==================== 8. 铁路12306 & 95306 ====================
 DOMAIN-SUFFIX,12306.cn
 DOMAIN-SUFFIX,95306.cn
