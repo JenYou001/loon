@@ -200,8 +200,8 @@ DOMAIN-SUFFIX,95306.cn
 DOMAIN-SUFFIX,rails.com.cn
 
 # ==================== ZhuanZhuan  ====================
-DOMAIN-SUFFIX,zhuanzhuan.com,DIRECT
-DOMAIN-SUFFIX,zhuan-zhuan.cn,DIRECT
-DOMAIN-SUFFIX,zhuancorp.com,DIRECT
-DOMAIN-SUFFIX,zhuanspirit.com,DIRECT
-DOMAIN-SUFFIX,zhuanzfx.com,DIRECT
+DOMAIN-SUFFIX,zhuanzhuan.com
+DOMAIN-SUFFIX,zhuan-zhuan.cn
+DOMAIN-SUFFIX,zhuancorp.com
+DOMAIN-SUFFIX,zhuanspirit.com
+DOMAIN-SUFFIX,zhuanzfx.com
