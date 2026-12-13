@@ -198,3 +198,10 @@ DOMAIN-SUFFIX,kanzhun.com
 DOMAIN-SUFFIX,12306.cn
 DOMAIN-SUFFIX,95306.cn
 DOMAIN-SUFFIX,rails.com.cn
+
+# ==================== ZhuanZhuan  ====================
+DOMAIN-SUFFIX,zhuanzhuan.com,DIRECT
+DOMAIN-SUFFIX,zhuan-zhuan.cn,DIRECT
+DOMAIN-SUFFIX,zhuancorp.com,DIRECT
+DOMAIN-SUFFIX,zhuanspirit.com,DIRECT
+DOMAIN-SUFFIX,zhuanzfx.com,DIRECT
