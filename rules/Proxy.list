@@ -80,6 +80,7 @@ DOMAIN,dyvwhs7jlfw68.cloudfront.net
 # ========== Telegram ==========
 DOMAIN-SUFFIX,telegram.org
 DOMAIN-SUFFIX,telegram.me
+DOMAIN-SUFFIX,telegram.dog
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,telegra.ph
@@ -131,6 +132,9 @@ DOMAIN-SUFFIX,twtrdns.net
 DOMAIN-SUFFIX,twitteroauth.com
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,pscp.tv
+DOMAIN-SUFFIX,periscope.tv
+DOMAIN-SUFFIX,twitter.jp
 
 # ========== GitHub ==========
 DOMAIN-SUFFIX,github.com
@@ -152,6 +156,7 @@ DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redd.it
 DOMAIN-SUFFIX,reddithelp.com
+DOMAIN-SUFFIX,reddit.app.link
 
 # ========== Spotify ==========
 DOMAIN-SUFFIX,spotify.com
@@ -165,6 +170,11 @@ DOMAIN-SUFFIX,spotify.link
 DOMAIN-SUFFIX,byspotify.com
 DOMAIN-SUFFIX,tospotify.com
 DOMAIN-SUFFIX,spotify.dev
+DOMAIN,audio-ak-spotify-com.akamaized.net
+DOMAIN,audio4-ak-spotify-com.akamaized.net
+DOMAIN,heads-ak-spotify-com.akamaized.net
+DOMAIN,heads4-ak-spotify-com.akamaized.net
+
 
 # ========== Meta AI + Muse ==========
 DOMAIN-SUFFIX,meta.ai
