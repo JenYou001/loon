@@ -1,23 +1,22 @@
 # =====================================================================
-# Apple Proxy Ruleset (Loon) [美区账号专属 · 官方语法核验版]
-# 核验标准：100% 符合 Loon 官方 Rule 语法 · 零 CIDR 重叠 · 防 APNs 劫持
+# Apple Proxy Ruleset (Loon - 2026-12) [美区账号专属 · 第一版修正]
 # =====================================================================
 
-# --- 1. 账号、商店与核心主站 ---
+# --- 1. Main, Account & Storefront ---
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.co
 DOMAIN-SUFFIX,appleid.com
 DOMAIN-SUFFIX,appstore.com
 DOMAIN-SUFFIX,appsto.re
 
-# --- 2. iCloud、云服务与地图 ---
+# --- 2. iCloud, CloudKit & MapKit ---
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple-livephotoskit.com
 
-# --- 3. 影音、新闻与生态硬件 ---
+# --- 3. Media, Entertainment & Ecosystem ---
 DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,applemusic.com
 DOMAIN-SUFFIX,apple.news
@@ -25,23 +24,23 @@ DOMAIN-SUFFIX,apple.tv
 DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,beatsbydre.com
 
-# --- 4. .apple 顶级域 (底层接口 / 现代服务) ---
+# --- 4. .apple TLD (Safe Browsing / DoH / Relay / Maps) ---
 DOMAIN-SUFFIX,apple
 
-# --- 5. 核心 CDN 与静态资源分发 ---
+# --- 5. CDN & Core Infrastructure ---
 DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,apple-dns.net
 
-# --- 6. 开发者生态与历史兼容域名 (已修正纯域名格式) ---
+# --- 6. Developer & Legacy (修正纯域名格式) ---
 DOMAIN-SUFFIX,swift.org
 DOMAIN,https://appleschoolcontent.com
 DOMAIN,https://axm-usercontent-apple.com
 DOMAIN-SUFFIX,me.com
 DOMAIN-SUFFIX,mac.com
 
-# --- 7. 非 17 段官方独立 IP-CIDR ---
+# --- 7. IP-CIDR (剔除 17.0.0.0/8 全段，保留独立网段) ---
 IP-CIDR,63.92.224.0/19,no-resolve
 IP-CIDR,65.199.22.0/23,no-resolve
 IP-CIDR,139.178.128.0/18,no-resolve
