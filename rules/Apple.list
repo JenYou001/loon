@@ -1,5 +1,5 @@
 # =====================================================================
-# Apple Proxy Ruleset (Loon - 2026-12) [美区账号专属 · 第一版修正]
+# Apple Proxy Ruleset (Loon) [美区账号专属 · 零错误纯净版]
 # =====================================================================
 
 # --- 1. Main, Account & Storefront ---
@@ -33,14 +33,14 @@ DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,apple-dns.net
 
-# --- 6. Developer & Legacy (修正纯域名格式) ---
+# --- 6. Developer & Legacy ---
 DOMAIN-SUFFIX,swift.org
-DOMAIN,https://appleschoolcontent.com
-DOMAIN,https://axm-usercontent-apple.com
+DOMAIN,upload.appleschoolcontent.com
+DOMAIN,icons.axm-usercontent-apple.com
 DOMAIN-SUFFIX,me.com
 DOMAIN-SUFFIX,mac.com
 
-# --- 7. IP-CIDR (剔除 17.0.0.0/8 全段，保留独立网段) ---
+# --- 7. IP-CIDR (保留独立非 17 段) ---
 IP-CIDR,63.92.224.0/19,no-resolve
 IP-CIDR,65.199.22.0/23,no-resolve
 IP-CIDR,139.178.128.0/18,no-resolve
