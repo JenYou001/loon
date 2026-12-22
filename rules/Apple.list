@@ -36,8 +36,8 @@ DOMAIN-SUFFIX,apple-dns.net
 
 # --- 6. 开发者生态与历史兼容域名 (已修正纯域名格式) ---
 DOMAIN-SUFFIX,swift.org
-DOMAIN,appleschoolcontent.com
-DOMAIN,axm-usercontent-apple.com
+DOMAIN,https://appleschoolcontent.com
+DOMAIN,https://axm-usercontent-apple.com
 DOMAIN-SUFFIX,me.com
 DOMAIN-SUFFIX,mac.com
 
