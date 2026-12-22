@@ -1,6 +1,6 @@
 # =====================================================================
-# Apple Proxy Ruleset (Loon - 2026-12) [美区账号专属 · 终极精简版]
-# 优化说明：剔除冗余段、防止国区推送(APNs)劫持、适配 Loon 底层引擎
+# Apple Proxy Ruleset (Loon) [美区账号专属 · 官方语法核验版]
+# 核验标准：100% 符合 Loon 官方 Rule 语法 · 零 CIDR 重叠 · 防 APNs 劫持
 # =====================================================================
 
 # --- 1. 账号、商店与核心主站 ---
@@ -25,7 +25,7 @@ DOMAIN-SUFFIX,apple.tv
 DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,beatsbydre.com
 
-# --- 4. .apple 顶级域 (底层接口 / 专用代理 / 现代服务) ---
+# --- 4. .apple 顶级域 (底层接口 / 现代服务) ---
 DOMAIN-SUFFIX,apple
 
 # --- 5. 核心 CDN 与静态资源分发 ---
@@ -34,15 +34,14 @@ DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,apple-dns.net
 
-# --- 6. 开发者生态与历史兼容域名 ---
+# --- 6. 开发者生态与历史兼容域名 (已修正纯域名格式) ---
 DOMAIN-SUFFIX,swift.org
-DOMAIN,https://appleschoolcontent.com
-DOMAIN,https://axm-usercontent-apple.com
+DOMAIN,appleschoolcontent.com
+DOMAIN,axm-usercontent-apple.com
 DOMAIN-SUFFIX,me.com
 DOMAIN-SUFFIX,mac.com
 
-# --- 7. 非 17 段官方独立 IP-CIDR (纯底层无域名直连IP补充) ---
-# 注：已移除 17.0.0.0/8 全段，避免劫持直连的 APNs 推送及大陆 CDN 节点
+# --- 7. 非 17 段官方独立 IP-CIDR ---
 IP-CIDR,63.92.224.0/19,no-resolve
 IP-CIDR,65.199.22.0/23,no-resolve
 IP-CIDR,139.178.128.0/18,no-resolve
