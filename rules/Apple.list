@@ -1,38 +1,38 @@
 # =====================================================================
-# Apple Proxy Ruleset (Loon) [美区账号专属 · 零错误纯净版]
+# [2/4] Apple_Proxy.list - 美区 Apple 专属代理规则集（修正优化定稿版）
 # =====================================================================
 
-# --- 1. Main, Account & Storefront ---
+# --- 1. 账号、商店与核心门户 ---
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.co
 DOMAIN-SUFFIX,appleid.com
 DOMAIN-SUFFIX,appstore.com
 
-# --- 2. iCloud, CloudKit & MapKit ---
+# --- 2. iCloud 云同步、开发套件与地图 ---
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple-livephotoskit.com
 
-# --- 3. Media, Entertainment & Ecosystem ---
+# --- 3. 流媒体、音乐与生态硬件 ---
 DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,applemusic.com
 DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,beatsbydre.com
 
-# --- 4. .apple TLD & Private Relay (Safe Browsing / DoH / Relay / Maps) ---
+# --- 4. .apple 顶级域与 iCloud+ 私密接力出口 ---
 DOMAIN-SUFFIX,apple
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 
-# --- 5. CDN & Core Infrastructure ---
+# --- 5. 静态资源 CDN 与底层 DNS ---
 DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,apple-dns.net
 
-# --- 6. IP-CIDR (Apple 底层直连 IP 补充) ---
+# --- 6. Apple 官方直属 IPv4 段 ---
 IP-CIDR,63.92.224.0/19,no-resolve
 IP-CIDR,65.199.22.0/23,no-resolve
 IP-CIDR,139.178.128.0/18,no-resolve
