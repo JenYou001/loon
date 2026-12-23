@@ -1,214 +1,224 @@
-# 零冗余终极定稿版（2026-12）：全网公共底座 + 8大核心 App 纯净国内直连规则集
+# =====================================================================
+# 零冗余终极定稿版（2026-12）：全网公共底座 + 9大核心 App 纯净国内直连规则集
 # 核验标准：100%现役实锤活跃域 · 零空匹配/猜测变体 · 零广告追踪 · 适配私有 DoH
+#
+# 【核心设计目标与功能说明】
+# 1. 强制国内直连（高速低延迟）：
+#    精准锁定微信、B站、阿里系、京东、拼多多、滴滴、BOSS直聘、12306、转转等高频应用
+#    的官方业务与静态资源域，走本地宽带直连，避免绕行海外节点造成卡顿或浪费流量。
+# 2. 打通跨平台公共基础设施（防报错兼容）：
+#    统一放行地图定位、滑块/行为验证码、公安部 CTID 实名认证及银联云闪付网关，
+#    彻底解决代理环境下验证码加载失败、无法定位、唤起支付报错等痛点。
+# 3. 拦截冗余广告与追踪（去污净化）：
+#    主动剔除 wxs.qq.com、mmstat.com 等常见广告分发与埋点域名，减少后台无效请求。
+# 4. 适配加密 DNS 与 CDN 调度（防解析绕道）：
+#    囊括阿里云（cdngslb/aliyuncs）与腾讯云（myqcloud/gtimg）底层 CDN 调度与对象存储，
+#    确保开启私有 DoH 时仍能就近分配国内最优节点。
 # =====================================================================
 
 # ==================== [公共模块] 全网与集团通用基础设施 ====================
-# --- 1. 地图与定位导航（高德 / 腾讯 / 百度） ---
-DOMAIN-SUFFIX,amap.com
-DOMAIN-SUFFIX,amapauto.com
-DOMAIN-SUFFIX,autonavi.com
-DOMAIN-SUFFIX,gaode.com
-DOMAIN-SUFFIX,map.qq.com
-DOMAIN-SUFFIX,map.baidu.com
-DOMAIN-SUFFIX,map.bdimg.com
+# --- 1. 地图与定位导航（保障打车、外卖、社交定位正常） ---
+DOMAIN-SUFFIX,amap.com               # 高德地图主域
+DOMAIN-SUFFIX,amapauto.com           # 高德地图车机版
+DOMAIN-SUFFIX,autonavi.com           # 高德定位与导航 SDK 接口
+DOMAIN-SUFFIX,gaode.com              # 高德网页与服务域
+DOMAIN-SUFFIX,map.qq.com             # 腾讯地图与位置服务
+DOMAIN-SUFFIX,map.baidu.com          # 百度地图主域
+DOMAIN-SUFFIX,map.bdimg.com          # 百度地图静态瓦片与图标资源
 
-# --- 2. 行为验证码（极验 / 网易易盾 / 腾讯防水墙） ---
-# --- 2. 行为验证码（极验 / 网易易盾 / 腾讯防水墙） ---
-DOMAIN-SUFFIX,geetest.com
-DOMAIN-SUFFIX,geevisit.com
-DOMAIN-SUFFIX,dun.163.com
-DOMAIN-SUFFIX,cstaticdun.126.net
-DOMAIN-SUFFIX,cstaticdun1.126.net
-DOMAIN-SUFFIX,captcha.qq.com
-DOMAIN,turing.captcha.qcloud.com
+# --- 2. 行为验证码（保障登录、抢票时的滑块/点选验证秒开） ---
+DOMAIN-SUFFIX,geetest.com            # 极验行为验证核心接口
+DOMAIN-SUFFIX,geevisit.com           # 极验验证静态资源加载
+DOMAIN-SUFFIX,dun.163.com            # 网易易盾风控与验证码接口
+DOMAIN-SUFFIX,cstaticdun.126.net     # 网易易盾静态资源 CDN 1
+DOMAIN-SUFFIX,cstaticdun1.126.net    # 网易易盾静态资源 CDN 2
+DOMAIN-SUFFIX,captcha.qq.com         # 腾讯防水墙验证码主域
+DOMAIN,turing.captcha.qcloud.com     # 腾讯云图灵验证码调度节点
 
-# --- 3. 国家级实名认证（公安部 CTID） ---
-DOMAIN-SUFFIX,ctid.com.cn
+# --- 3. 国家级实名认证（保障政务、出行、金融刷脸与实名核验） ---
+DOMAIN-SUFFIX,ctid.com.cn            # 公安部“互联网+”可信身份认证平台
 
-# --- 4. 统一支付网关（中国银联 / 云闪付） ---
-DOMAIN-SUFFIX,95516.com
-DOMAIN-SUFFIX,unionpay.com
-DOMAIN-SUFFIX,unionpaysecure.com
+# --- 4. 统一支付网关（保障各大 App 唤起银行卡/云闪付支付） ---
+DOMAIN-SUFFIX,95516.com              # 中国银联官方与快捷支付
+DOMAIN-SUFFIX,unionpay.com           # 银联国际与业务网关
+DOMAIN-SUFFIX,unionpaysecure.com     # 银联安全控件与支付校验
 
-# --- 5. 集团通用 CDN、OSS 存储与下载分发（保障买家秀/小程序图片加载） ---
-DOMAIN-SUFFIX,gtimg.com
-DOMAIN-SUFFIX,aliyuncs.com
-DOMAIN,dldir1.qq.com
+# --- 5. 集团通用 CDN、OSS 存储与下载分发（保障图片/视频及 CNAME 调度直连） ---
+DOMAIN-SUFFIX,gtimg.com              # 腾讯系全网静态资源 CDN
+DOMAIN-SUFFIX,aliyuncs.com           # 阿里云 OSS 对象存储（大量国内 App 托管头像/图片）
+DOMAIN-SUFFIX,cdngslb.com            # 阿里云 CDN 全局负载均衡 CNAME 调度后缀
+DOMAIN-SUFFIX,kunlunar.com           # 阿里云 CDN 节点调度域名 1
+DOMAIN-SUFFIX,kunlunca.com           # 阿里云 CDN 节点调度域名 2
+DOMAIN,dldir1.qq.com                 # 腾讯系软件与更新包官方直连下载节点
 
 # ==================== 1. 微信（WeChat） ====================
-# --- 核心通信、视频号与服务端（已剔除 wxs.qq.com 广告域） ---
-DOMAIN-SUFFIX,wechat.com
-DOMAIN-SUFFIX,weixin.com
-DOMAIN-SUFFIX,weixin.qq.com
-DOMAIN-SUFFIX,wx.qq.com
-DOMAIN-SUFFIX,wechatlegal.net
-DOMAIN-SUFFIX,video.qq.com
-DOMAIN-SUFFIX,url.cn
-DOMAIN,wup.imtt.qq.com
-DOMAIN,weixin110.qq.com
-DOMAIN,vweixinf.tc.qq.com
-DOMAIN,vweixinthumb.tc.qq.com
+# --- 核心通信、视频号与服务端（已剔除 wxs.qq.com 朋友圈广告域） ---
+DOMAIN-SUFFIX,wechat.com             # 微信国际与基础服务域
+DOMAIN-SUFFIX,weixin.com             # 微信通用业务域
+DOMAIN-SUFFIX,weixin.qq.com          # 微信核心长连接、消息收发与网页授权
+DOMAIN-SUFFIX,wx.qq.com              # 微信文件传输、网页版及媒体接口
+DOMAIN-SUFFIX,video.qq.com           # 朋友圈视频、公众号内嵌视频流分发
+DOMAIN-SUFFIX,url.cn                 # 微信短链接跳转与网页防红检测
+DOMAIN,wup.imtt.qq.com               # 微信内置 X5 浏览器内核更新与规则下发
+DOMAIN,weixin110.qq.com              # 微信安全中心与账号异常解封
+DOMAIN,vweixinf.tc.qq.com            # 微信视频号与聊天视频 CDN 节点
+DOMAIN,vweixinthumb.tc.qq.com        # 微信聊天视频与朋友圈封面缩略图
 
 # --- 微信头像与图片资源 ---
-DOMAIN-SUFFIX,qpic.cn
-DOMAIN-SUFFIX,qlogo.cn
+DOMAIN-SUFFIX,qpic.cn                # 微信聊天图片、朋友圈配图与表情包 CDN
+DOMAIN-SUFFIX,qlogo.cn               # 微信用户头像与公众号 Logo CDN
 
 # --- 小程序生态与资源库 ---
-DOMAIN-SUFFIX,servicewechat.com
-DOMAIN-SUFFIX,weixinbridge.com
-DOMAIN-SUFFIX,wxapp.tc.qq.com
-DOMAIN-SUFFIX,res.wx.qq.com
-DOMAIN-SUFFIX,qcloud.la
-DOMAIN-SUFFIX,myqcloud.com
+DOMAIN-SUFFIX,servicewechat.com      # 微信小程序核心后台接口与分包加载
+DOMAIN-SUFFIX,weixinbridge.com       # 微信网页 JS-SDK 通信桥接
+DOMAIN-SUFFIX,wxapp.tc.qq.com        # 小程序媒体流与资源加速节点
+DOMAIN-SUFFIX,qcloud.la              # 微信小程序云开发默认环境域名
+DOMAIN-SUFFIX,myqcloud.com           # 腾讯云 COS 存储（大量小程序与国内 App 静态资源）
 
 # --- 微信支付 ---
-DOMAIN-SUFFIX,tenpay.com
-DOMAIN-SUFFIX,wechatpay.com
-DOMAIN-SUFFIX,wechatpay.cn
+DOMAIN-SUFFIX,tenpay.com             # 财付通底层清算与红包接口
+DOMAIN-SUFFIX,wechatpay.com          # 微信支付主业务与商户接口
+DOMAIN-SUFFIX,wechatpay.cn           # 微信支付国内专用网关
 
 # ==================== 2. 哔哩哔哩（Bilibili） ====================
-DOMAIN-SUFFIX,bilibili.com
-DOMAIN-SUFFIX,bilibili.cn
-DOMAIN-SUFFIX,biliapi.com
-DOMAIN-SUFFIX,biliapi.net
-DOMAIN-SUFFIX,biligame.com
+# --- 主站、API 与游戏 ---
+DOMAIN-SUFFIX,bilibili.com           # B站主站与网页端
+DOMAIN-SUFFIX,bilibili.cn            # B站国内备用主域
+DOMAIN-SUFFIX,biliapi.com            # B站客户端核心 API 接口 1
+DOMAIN-SUFFIX,biliapi.net            # B站客户端核心 API 接口 2
+DOMAIN-SUFFIX,biligame.com           # B站游戏中心与联运登录
 
-DOMAIN-SUFFIX,hdslb.com
-DOMAIN-SUFFIX,hdslb.net
-DOMAIN-SUFFIX,biliimg.com
-DOMAIN-SUFFIX,im9.com
-DOMAIN-SUFFIX,bilicdn1.com
-DOMAIN-SUFFIX,bilicdn2.com
-DOMAIN-SUFFIX,bilicdn3.com
-DOMAIN-SUFFIX,bilicdn4.com
-DOMAIN-SUFFIX,bilicdn5.com
+# --- 封面图、弹幕与静态资源 CDN ---
+DOMAIN-SUFFIX,hdslb.com              # B站核心静态资源、头像、封面与弹幕 CDN
+DOMAIN-SUFFIX,hdslb.net              # B站静态资源备用 CDN
+DOMAIN-SUFFIX,biliimg.com            # B站专栏与动态图片托管
+DOMAIN-SUFFIX,im9.com                # B站早期静态与活动资源域
+DOMAIN-SUFFIX,bilicdn1.com           # B站自建多线 CDN 节点
 
-DOMAIN-SUFFIX,acgvideo.com
-DOMAIN-SUFFIX,bilivideo.cn
-DOMAIN-SUFFIX,bilivideo.com
-DOMAIN-SUFFIX,bilivideo.net
-DOMAIN-SUFFIX,bilivideo.org
+# --- 视频流与直播流（保障 4K/杜比视频秒开不绕路） ---
+DOMAIN-SUFFIX,acgvideo.com           # B站早期视频流调度域
+DOMAIN-SUFFIX,bilivideo.cn           # B站核心视频流与直播推拉流节点（国内主力）
+DOMAIN-SUFFIX,bilivideo.com          # B站核心视频流分发节点
+DOMAIN-SUFFIX,bilivideo.net          # B站视频流跨网调度节点
+DOMAIN-SUFFIX,bilivideo.org          # B站视频流备用调度节点
 
-DOMAIN-SUFFIX,bilipay.com
-DOMAIN-SUFFIX,bilibilipay.com
-DOMAIN-SUFFIX,bilibilipay.cn
-DOMAIN-SUFFIX,b23.tv
-DOMAIN-SUFFIX,bili2233.cn
+# --- 支付与短链 ---
+DOMAIN-SUFFIX,bilipay.com            # B站大会员与充电支付接口 1
+DOMAIN-SUFFIX,bilibilipay.com        # B站支付网关 2
+DOMAIN-SUFFIX,bilibilipay.cn         # B站支付网关 3
+DOMAIN-SUFFIX,b23.tv                 # B站视频分享短链接
+DOMAIN-SUFFIX,bili2233.cn            # B站官方活动与短链跳转
 
 # ==================== 3. 阿里系 App（淘宝/天猫/支付宝/闲鱼/钉钉） ====================
-DOMAIN-SUFFIX,alibaba.com
-DOMAIN-SUFFIX,taobao.com
-DOMAIN-SUFFIX,tmall.com
-DOMAIN-SUFFIX,1688.com
-DOMAIN-SUFFIX,taopiaopiao.com
-DOMAIN-SUFFIX,fliggy.com
+# --- 电商与生活娱乐主域 ---
+DOMAIN-SUFFIX,alibaba.com            # 阿里巴巴集团主域
+DOMAIN-SUFFIX,taobao.com             # 淘宝主站与客户端 API
+DOMAIN-SUFFIX,tmall.com              # 天猫商城与旗舰店接口
+DOMAIN-SUFFIX,1688.com               # 阿里巴巴批发采购平台
+DOMAIN-SUFFIX,taopiaopiao.com        # 淘票票电影演出购票
+DOMAIN-SUFFIX,fliggy.com             # 飞猪旅行机票酒店预订
 
-# --- 阿里通用静态资源与 CDN（含阿里云 CDN CNAME 核心调度域） ---
-DOMAIN-SUFFIX,alicdn.com
-DOMAIN-SUFFIX,alikunlun.com
-DOMAIN-SUFFIX,taobaocdn.com
-DOMAIN-SUFFIX,tbcdn.com
-DOMAIN-SUFFIX,tbcdn.cn
-DOMAIN-SUFFIX,aliimg.com
-DOMAIN-SUFFIX,alibabausercontent.com
-DOMAIN-SUFFIX,alicloudccp.com
+# --- 阿里通用静态资源与 CDN ---
+DOMAIN-SUFFIX,alicdn.com             # 阿里全系前端脚本、样式与通用静态 CDN
+DOMAIN-SUFFIX,alikunlun.com          # 阿里云全局调度与安全加速节点
+DOMAIN-SUFFIX,taobaocdn.com          # 淘宝历史商品图与详情页 CDN
+DOMAIN-SUFFIX,tbcdn.com              # 淘宝/天猫组件与静态资源 CDN
+DOMAIN-SUFFIX,aliimg.com             # 阿里系商品图片与卖家秀存储
+DOMAIN-SUFFIX,alibabausercontent.com # 用户上传内容（评价晒图、头像、视频）
+DOMAIN-SUFFIX,alicloudccp.com        # 阿里云盘及阿里系文件传输存储服务
 
-DOMAIN-SUFFIX,aliapp.com
-DOMAIN-SUFFIX,aliapp.org
-DOMAIN-SUFFIX,tb.cn
+# --- 阿里移动端网关与短链 ---
+DOMAIN-SUFFIX,aliapp.com             # 阿里系移动应用开放平台与唤醒网关
+DOMAIN-SUFFIX,tb.cn                  # 淘宝口令与商品分享短链接
 
 # --- 菜鸟物流 & 饿了么 ---
-DOMAIN-SUFFIX,cainiao.com
-DOMAIN-SUFFIX,ele.me
-DOMAIN-SUFFIX,elemecdn.com
+DOMAIN-SUFFIX,cainiao.com            # 菜鸟裹裹物流轨迹与驿站取件码
+DOMAIN-SUFFIX,ele.me                 # 饿了么外卖点餐主域
+DOMAIN-SUFFIX,elemecdn.com           # 饿了么商户图片与静态资源 CDN
 
 # --- 支付宝与蚂蚁集团 ---
-DOMAIN-SUFFIX,alipay.com
-DOMAIN-SUFFIX,alipay.cn
-DOMAIN-SUFFIX,alipayobjects.com
-DOMAIN-SUFFIX,antgroup.com
-DOMAIN-SUFFIX,antfin.com
-DOMAIN-SUFFIX,zmxy.com.cn
+DOMAIN-SUFFIX,alipay.com             # 支付宝核心支付、账单与小程序接口
+DOMAIN-SUFFIX,alipay.cn              # 支付宝国内认证与业务网关
+DOMAIN-SUFFIX,alipayobjects.com      # 支付宝图标、安全控件与静态资源 CDN
+DOMAIN-SUFFIX,antgroup.com           # 蚂蚁集团基础服务接口
+DOMAIN-SUFFIX,antfin.com             # 蚂蚁金服风控与安全校验网关
+DOMAIN-SUFFIX,zmxy.com.cn            # 芝麻信用分查询与免押金授权
 
 # --- 闲鱼 & 钉钉 ---
-DOMAIN-SUFFIX,goofish.com
-DOMAIN-SUFFIX,dingtalk.com
-DOMAIN-SUFFIX,dingtalk.cn
-DOMAIN-SUFFIX,dingtalkapps.com
-DOMAIN-SUFFIX,dingtalk.org
+DOMAIN-SUFFIX,goofish.com            # 闲鱼二手交易主站与消息接口
+DOMAIN-SUFFIX,dingtalk.com           # 钉钉办公沟通、打卡与审批主域
+DOMAIN-SUFFIX,dingtalk.cn            # 钉钉国内企业服务网关
+DOMAIN-SUFFIX,dingtalkapps.com       # 钉钉微应用、文档与工作台接口
 
 # ==================== 4. 京东（JD） ====================
-DOMAIN-SUFFIX,jd.com
-DOMAIN-SUFFIX,jd.cn
-DOMAIN-SUFFIX,jd.hk
-DOMAIN-SUFFIX,jingdong.com
+# --- 京东商城主域 ---
+DOMAIN-SUFFIX,jd.com                 # 京东主站、购物车与核心交易 API
+DOMAIN-SUFFIX,jd.cn                  # 京东国内业务与营销活动域
 
 # --- 京东现役图片、视频流与静态资源 CDN ---
-DOMAIN,img.300hu.com
-DOMAIN,jvod.300hu.com
-DOMAIN-SUFFIX,360buyimg.com
-DOMAIN-SUFFIX,jdcache.com
-DOMAIN-SUFFIX,jdcdn.com
-DOMAIN-SUFFIX,jcloudcs.com
-DOMAIN-SUFFIX,jdcloud-oss.com
-DOMAIN-SUFFIX,jdcloudstatic.com
-DOMAIN-SUFFIX,jcloudvideo.com
-DOMAIN-SUFFIX,jcloudlive.com
-DOMAIN-SUFFIX,3.cn
+DOMAIN,img.300hu.com                 # 京东商品主图与详情页图片节点
+DOMAIN,jvod.300hu.com                # 京东商品讲解与买家秀短视频流节点
+DOMAIN-SUFFIX,360buyimg.com          # 京东全站核心图片、图标与前端资源 CDN
+DOMAIN-SUFFIX,jdcache.com            # 京东静态内容缓存加速节点
+DOMAIN-SUFFIX,jdcdn.com              # 京东云融合 CDN 分发节点
+DOMAIN-SUFFIX,jcloudcs.com           # 京东云云存储接口
+DOMAIN-SUFFIX,jdcloud-oss.com        # 京东云对象存储（保障图片加载）
+DOMAIN-SUFFIX,jdcloudstatic.com      # 京东云静态资源加速域
+DOMAIN-SUFFIX,jcloudvideo.com        # 京东直播与短视频点播节点
+DOMAIN-SUFFIX,jcloudlive.com         # 京东直播实时推拉流节点
+DOMAIN-SUFFIX,3.cn                   # 京东商品分享短链接
 
 # --- 京东支付、金融、物流与即时零售 ---
-DOMAIN-SUFFIX,jdpay.com
-DOMAIN-SUFFIX,baitiao.com
-DOMAIN-SUFFIX,jdfinance.com
-DOMAIN-SUFFIX,jdl.com
-DOMAIN-SUFFIX,jdl.cn
-DOMAIN-SUFFIX,jdwl.com
-DOMAIN-SUFFIX,daojia.com
-DOMAIN-SUFFIX,jddj.com
-DOMAIN-SUFFIX,yiyaojd.com
+DOMAIN-SUFFIX,jdpay.com              # 京东支付收银台与快捷支付
+DOMAIN-SUFFIX,baitiao.com            # 京东白条分期与信用接口
+DOMAIN-SUFFIX,jdfinance.com          # 京东金融理财与风控校验
+DOMAIN-SUFFIX,jdl.com                # 京东物流快递查询与寄件主域
+DOMAIN-SUFFIX,jdl.cn                 # 京东物流国内终端配送接口
+DOMAIN-SUFFIX,daojia.com             # 京东到家即时零售接口
+DOMAIN-SUFFIX,jddj.com               # 京东小时达/秒送业务域
+DOMAIN-SUFFIX,yiyaojd.com            # 京东健康与在线购药服务
 
 # ==================== 5. 拼多多（Pinduoduo） ====================
-DOMAIN-SUFFIX,pinduoduo.com
-DOMAIN-SUFFIX,pinduoduo.net
-DOMAIN-SUFFIX,yangkeduo.com
-DOMAIN-SUFFIX,pdd.cn
+# --- 核心交易主域 ---
+DOMAIN-SUFFIX,pinduoduo.com          # 拼多多主站、拼团与订单接口
+DOMAIN-SUFFIX,yangkeduo.com          # 拼多多客户端核心 API 与商户后台
 
-DOMAIN-SUFFIX,pddpic.com
-DOMAIN-SUFFIX,pddcdn.com
-DOMAIN-SUFFIX,pddugc.com
+# --- 商品图片、CDN 与用户晒图 ---
+DOMAIN-SUFFIX,pddpic.com             # 拼多多商品主图、SKU 图与图标 CDN
+DOMAIN-SUFFIX,pddcdn.com             # 拼多多前端脚本与静态资源 CDN
+DOMAIN-SUFFIX,pddugc.com             # 拼多多用户评价晒图与短视频 UGC 存储
 
-DOMAIN-SUFFIX,duoduomaicai.com
-DOMAIN-SUFFIX,pddpay.com
-DOMAIN-SUFFIX,pddim.com
+# --- 多多买菜、支付与客服 ---
+DOMAIN-SUFFIX,duoduomaicai.com       # 多多买菜生鲜自提与商品接口
+DOMAIN-SUFFIX,pddpay.com             # 多多钱包与免密支付网关
+DOMAIN-SUFFIX,pddim.com              # 拼多多官方客服与商家聊天长连接
 
 # ==================== 6. 滴滴出行（DiDi） ====================
-DOMAIN-SUFFIX,didi.cn
-DOMAIN-SUFFIX,didichuxing.com
-DOMAIN-SUFFIX,didiglobal.com
-DOMAIN-SUFFIX,didialift.com
-DOMAIN-SUFFIX,didiauto.com
-DOMAIN-SUFFIX,didistatic.com
-DOMAIN-SUFFIX,udache.com
-DOMAIN-SUFFIX,huaxiaozhu.com
-DOMAIN-SUFFIX,qingju.cn
-DOMAIN-SUFFIX,xiaojukeji.com
-DOMAIN-SUFFIX,didiwuxian.com
+# --- 网约车、顺风车与聚合出行 ---
+DOMAIN-SUFFIX,didi.cn                # 滴滴出行国内业务与短链域
+DOMAIN-SUFFIX,didichuxing.com        # 滴滴出行核心打车、派单与计价 API
+DOMAIN-SUFFIX,didiglobal.com         # 滴滴全球统一账号与基础服务接口
+DOMAIN-SUFFIX,didialift.com          # 滴滴顺风车业务与车主认证接口
+DOMAIN-SUFFIX,didiauto.com           # 滴滴自动驾驶与智慧交通服务
+DOMAIN-SUFFIX,didistatic.com         # 滴滴地图图标、活动页与静态资源 CDN
+DOMAIN-SUFFIX,udache.com             # 滴滴企业版与专车调度网关
+DOMAIN-SUFFIX,huaxiaozhu.com         # 花小猪打车独立业务与叫车接口
+DOMAIN-SUFFIX,qingju.cn              # 青桔单车/电单车扫码开锁与定位接口
+DOMAIN-SUFFIX,xiaojukeji.com         # 小桔车服（加油、充电、维保）接口
+DOMAIN-SUFFIX,didiwuxian.com         # 滴滴移动端长连接与实时位置推送
 
 # ==================== 7. BOSS直聘 ====================
-DOMAIN-SUFFIX,zhipin.com
-DOMAIN-SUFFIX,bosszhipin.com
-DOMAIN-SUFFIX,dianzhangzhipin.com
-DOMAIN-SUFFIX,kanzhun.com
+DOMAIN-SUFFIX,zhipin.com             # BOSS直聘主站、职位搜索与即时沟通 API
+DOMAIN-SUFFIX,bosszhipin.com         # BOSS直聘静态资源与简历附件存储
+DOMAIN-SUFFIX,dianzhangzhipin.com    # 店长直聘（蓝领/服务业招聘）业务域
+DOMAIN-SUFFIX,kanzhun.com            # 看准网（关联公司薪资与面试评价数据）
 
 # ==================== 8. 铁路12306 & 95306 ====================
-DOMAIN-SUFFIX,12306.cn
-DOMAIN-SUFFIX,95306.cn
-DOMAIN-SUFFIX,rails.com.cn
+DOMAIN-SUFFIX,12306.cn               # 中国铁路 12306 客运购票、候补与余票查询
+DOMAIN-SUFFIX,95306.cn               # 中国铁路 95306 货运与物流服务平台
+DOMAIN-SUFFIX,rails.com.cn           # 铁科院官方底层技术与票务安全校验域
 
-# ==================== ZhuanZhuan  ====================
-DOMAIN-SUFFIX,zhuanzhuan.com
-DOMAIN-SUFFIX,zhuan-zhuan.cn
-DOMAIN-SUFFIX,zhuancorp.com
-DOMAIN-SUFFIX,zhuanspirit.com
-DOMAIN-SUFFIX,zhuanzfx.com
-DOMAIN-SUFFIX,zhuanstatic.com
+# ==================== 9. 转转（ZhuanZhuan） ====================
+DOMAIN-SUFFIX,zhuanzhuan.com         # 转转二手交易主站、验机报告与聊天 API
+DOMAIN-SUFFIX,zhuan-zhuan.cn         # 转转国内小程序与移动端业务网关
+DOMAIN-SUFFIX,zhuanstatic.com        # 转转商品图片、头像与前端静态资源 CDN
