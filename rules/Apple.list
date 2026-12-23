@@ -7,7 +7,6 @@ DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.co
 DOMAIN-SUFFIX,appleid.com
 DOMAIN-SUFFIX,appstore.com
-DOMAIN-SUFFIX,appsto.re
 
 # --- 2. iCloud, CloudKit & MapKit ---
 DOMAIN-SUFFIX,icloud.com
@@ -22,8 +21,10 @@ DOMAIN-SUFFIX,applemusic.com
 DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,beatsbydre.com
 
-# --- 4. .apple TLD (Safe Browsing / DoH / Relay / Maps) ---
+# --- 4. .apple TLD & Private Relay (Safe Browsing / DoH / Relay / Maps) ---
 DOMAIN-SUFFIX,apple
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 
 # --- 5. CDN & Core Infrastructure ---
 DOMAIN-SUFFIX,cdn-apple.com
@@ -31,11 +32,7 @@ DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,apple-dns.net
 
-# --- 6. Developer & Legacy ---
-DOMAIN-SUFFIX,me.com
-DOMAIN-SUFFIX,mac.com
-
-# --- 7. IP-CIDR  ---
+# --- 6. IP-CIDR (Apple 底层直连 IP 补充) ---
 IP-CIDR,63.92.224.0/19,no-resolve
 IP-CIDR,65.199.22.0/23,no-resolve
 IP-CIDR,139.178.128.0/18,no-resolve
