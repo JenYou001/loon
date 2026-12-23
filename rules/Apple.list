@@ -19,8 +19,6 @@ DOMAIN-SUFFIX,apple-livephotoskit.com
 # --- 3. Media, Entertainment & Ecosystem ---
 DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,applemusic.com
-DOMAIN-SUFFIX,apple.news
-DOMAIN-SUFFIX,apple.tv
 DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,beatsbydre.com
 
@@ -34,13 +32,10 @@ DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,apple-dns.net
 
 # --- 6. Developer & Legacy ---
-DOMAIN-SUFFIX,swift.org
-DOMAIN,upload.appleschoolcontent.com
-DOMAIN,icons.axm-usercontent-apple.com
 DOMAIN-SUFFIX,me.com
 DOMAIN-SUFFIX,mac.com
 
-# --- 7. IP-CIDR (保留独立非 17 段) ---
+# --- 7. IP-CIDR  ---
 IP-CIDR,63.92.224.0/19,no-resolve
 IP-CIDR,65.199.22.0/23,no-resolve
 IP-CIDR,139.178.128.0/18,no-resolve
