@@ -1,8 +1,6 @@
 # ============================================================
-# Apple Block Ruleset (Loon) - 最终安全稳定版（零耗电重试风险）
-#
-# 用途：精准阻断 Apple 搜索广告、归因及 App 行为埋点（已避开系统高重试守护进程与售后诊断域）。
-# 注意：请务必放在 Apple.list 之前加载，并在策略中指向 REJECT。
+# [4/4] Apple_Block.list - 最终安全稳定版
+# 策略指向：REJECT | 优先级：必须放在 Apple_Proxy 之前
 # ============================================================
 
 # --- 1. 广告、归因与 SKAdNetwork ---
@@ -17,7 +15,7 @@ DOMAIN,marketing.services.apple
 DOMAIN,prd-usw2-requestattribution-iad.apple.com
 DOMAIN,proxy-skadnetwork.apple.com
 
-# --- 2. 静默遥测与指标统计（已剔除 diagnostics 与 cstat 防止耗电重试） ---
+# --- 2. 静默遥测与指标统计（已剔除高耗电重试与售后诊断域） ---
 DOMAIN,aios-otel-collector.g.apple.com
 DOMAIN,axm-telemetry.apple.com
 DOMAIN,databeacon.apple.com
