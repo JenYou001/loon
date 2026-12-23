@@ -1,5 +1,6 @@
 # =====================================================================
-# Global Proxy Ruleset (Loon) [海外核心服务与 AI 生态 · 零错误纯净版]
+# [3/4] Global_Proxy.list (Part 1/2) - 海外核心服务与 AI 生态代理规则集
+# 策略指向：Proxy | 优先级：排在 Apple_Proxy 之后、Direct 之前
 # =====================================================================
 
 # ========== 1. 通用人机验证 / 支付 / 基础组件 ==========
@@ -26,7 +27,6 @@ DOMAIN-SUFFIX,adtidy.org
 
 # ========== 3. Google ==========
 DOMAIN-SUFFIX,google.com
-DOMAIN-SUFFIX,google.jp
 DOMAIN-SUFFIX,google.co.jp
 DOMAIN-SUFFIX,google.com.hk
 DOMAIN-SUFFIX,gmail.com
@@ -46,7 +46,6 @@ DOMAIN-SUFFIX,google.dev
 
 # ========== 4. YouTube ==========
 DOMAIN-SUFFIX,youtube.com
-DOMAIN-SUFFIX,youtube.jp
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,yt.be
@@ -72,7 +71,6 @@ DOMAIN-SUFFIX,bravecdn.com
 
 # ========== 7. Duolingo ==========
 DOMAIN-SUFFIX,duolingo.com
-DOMAIN-SUFFIX,duolingo.cn
 DOMAIN,d1btvuu4dwu627.cloudfront.net
 DOMAIN,d35aaqx5ub95lt.cloudfront.net
 DOMAIN,d1vq87e9lcf771.cloudfront.net
@@ -82,123 +80,3 @@ DOMAIN,d7mj4aqfscim2.cloudfront.net
 DOMAIN,d3kwyfyztuo0xs.cloudfront.net
 DOMAIN,d1b8nqdff6d679.cloudfront.net
 DOMAIN,dyvwhs7jlfw68.cloudfront.net
-
-# ========== 8. Telegram ==========
-DOMAIN-SUFFIX,telegram.org
-DOMAIN-SUFFIX,telegram.me
-DOMAIN-SUFFIX,telegram.dog
-DOMAIN-SUFFIX,t.me
-DOMAIN-SUFFIX,telegra.ph
-DOMAIN-SUFFIX,legra.ph
-DOMAIN-SUFFIX,telegram-cdn.org
-DOMAIN-SUFFIX,cdn-telegram.org
-DOMAIN-SUFFIX,telegramdownload.com
-DOMAIN-SUFFIX,tdesktop.com
-DOMAIN-SUFFIX,ton.org
-DOMAIN-SUFFIX,stel.com
-DOMAIN-SUFFIX,toncenter.com
-DOMAIN-SUFFIX,graph.org
-DOMAIN-SUFFIX,telesco.pe
-DOMAIN-SUFFIX,fragment.com
-DOMAIN-SUFFIX,contest.com
-DOMAIN-SUFFIX,tg.dev
-DOMAIN-SUFFIX,comments.app
-DOMAIN-SUFFIX,usercontent.dev
-DOMAIN-SUFFIX,quiz.directory
-IP-CIDR,91.105.192.0/23,no-resolve
-IP-CIDR,91.108.4.0/22,no-resolve
-IP-CIDR,91.108.8.0/22,no-resolve
-IP-CIDR,91.108.12.0/22,no-resolve
-IP-CIDR,91.108.16.0/22,no-resolve
-IP-CIDR,91.108.20.0/22,no-resolve
-IP-CIDR,91.108.56.0/22,no-resolve
-IP-CIDR,149.154.160.0/20,no-resolve
-IP-CIDR,185.76.151.0/24,no-resolve
-IP-CIDR,95.161.64.0/20,no-resolve
-IP-CIDR,109.239.140.0/24,no-resolve
-IP-CIDR,5.28.192.0/18,no-resolve
-IP-CIDR6,2001:b28:f23c::/48,no-resolve
-IP-CIDR6,2001:b28:f23d::/48,no-resolve
-IP-CIDR6,2001:b28:f23f::/48,no-resolve
-IP-CIDR6,2001:67c:4e8::/48,no-resolve
-IP-CIDR6,2a0a:f280::/32,no-resolve
-
-# ========== 9. X / Twitter / Grok ==========
-DOMAIN-SUFFIX,x.com
-DOMAIN-SUFFIX,twitter.com
-DOMAIN-SUFFIX,t.co
-DOMAIN-SUFFIX,twimg.com
-DOMAIN-SUFFIX,twvid.com
-DOMAIN-SUFFIX,twttr.com
-DOMAIN-SUFFIX,twttr.net
-DOMAIN-SUFFIX,twtrdns.net
-DOMAIN-SUFFIX,twitteroauth.com
-DOMAIN-SUFFIX,grok.com
-DOMAIN-SUFFIX,x.ai
-DOMAIN-SUFFIX,twitter.jp
-
-# ========== 10. GitHub ==========
-DOMAIN-SUFFIX,github.com
-DOMAIN-SUFFIX,githubusercontent.com
-DOMAIN-SUFFIX,githubassets.com
-DOMAIN-SUFFIX,github.io
-DOMAIN-SUFFIX,github.dev
-DOMAIN-SUFFIX,dependabot.com
-DOMAIN-SUFFIX,githubstatus.com
-DOMAIN-SUFFIX,githubapp.com
-DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN-SUFFIX,ghcr.io
-DOMAIN-SUFFIX,gh.io
-DOMAIN-SUFFIX,git.io
-
-# ========== 11. Reddit ==========
-DOMAIN-SUFFIX,reddit.com
-DOMAIN-SUFFIX,redditstatic.com
-DOMAIN-SUFFIX,redditmedia.com
-DOMAIN-SUFFIX,redd.it
-DOMAIN-SUFFIX,reddithelp.com
-DOMAIN-SUFFIX,reddit.app.link
-
-# ========== 12. Spotify ==========
-DOMAIN-SUFFIX,spotify.com
-DOMAIN-SUFFIX,spotify.jp
-DOMAIN-SUFFIX,scdn.co
-DOMAIN-SUFFIX,pscdn.co
-DOMAIN-SUFFIX,spotifycdn.com
-DOMAIN-SUFFIX,spotifycdn.net
-DOMAIN-SUFFIX,spoti.fi
-DOMAIN-SUFFIX,spotify.link
-DOMAIN-SUFFIX,byspotify.com
-DOMAIN-SUFFIX,tospotify.com
-DOMAIN-SUFFIX,spotify.dev
-DOMAIN,audio-ak-spotify-com.akamaized.net
-DOMAIN,audio4-ak-spotify-com.akamaized.net
-DOMAIN,heads-ak-spotify-com.akamaized.net
-DOMAIN,heads4-ak-spotify-com.akamaized.net
-
-# ========== 13. Meta AI + Muse ==========
-DOMAIN-SUFFIX,meta.ai
-DOMAIN-SUFFIX,muse.ai
-DOMAIN-SUFFIX,museai.com
-DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,metaaivm.com
-DOMAIN-SUFFIX,metaaiusercontent.com
-DOMAIN-SUFFIX,ecto1usercontent.com
-DOMAIN-SUFFIX,fbcdn.net
-DOMAIN-SUFFIX,fbsbx.com
-DOMAIN-SUFFIX,atmeta.com
-DOMAIN,meta.privacy-gateway.cloudflare.com
-DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
-DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
-DOMAIN,meta-ohttp-config-prod.fastly-edge.com
-DOMAIN,meta-agents-apps.workers.dev
-DOMAIN-SUFFIX,llama.com
-
-# ========== 14. Manus & Monica ==========
-DOMAIN-SUFFIX,manus.im
-DOMAIN-SUFFIX,manus.ai
-DOMAIN-SUFFIX,monica.im
-DOMAIN-SUFFIX,manuscdn.com
-DOMAIN-SUFFIX,manusvm.computer
-DOMAIN-SUFFIX,manus.space
-DOMAIN,d1oupeiobkpcny.cloudfront.net
