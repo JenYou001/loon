@@ -1,49 +1,37 @@
 # ============================================================
-# Apple Block Ruleset (Loon) - 最终安全稳定版
+# Apple Block Ruleset (Loon) - 最终安全稳定版（零耗电重试风险）
 #
-# 用途：阻断 Apple 广告、归因、诊断与遥测端点（不影响系统功能与功耗）。
-# 注意：请将本规则集放在 Apple.list 之前加载，并在策略中指向 REJECT。
+# 用途：精准阻断 Apple 搜索广告、归因及 App 行为埋点（已避开系统高重试守护进程与售后诊断域）。
+# 注意：请务必放在 Apple.list 之前加载，并在策略中指向 REJECT。
 # ============================================================
 
-# --- 广告、归因与 SKAdNetwork ---
+# --- 1. 广告、归因与 SKAdNetwork ---
 DOMAIN-SUFFIX,iadsdk.apple.com
 DOMAIN,advp.apple.com
 DOMAIN,api-adservices.apple.com
 DOMAIN,banners.itunes.apple.com
-DOMAIN,dz1dt3wqswdezgx4j2ryem5iad.apple.com
-DOMAIN,flirfvysba2opz0zmzqs5iuiad.apple.com
 DOMAIN,iad.apple.com
 DOMAIN,iadcontent.apple.com
 DOMAIN,iadmoo.apple.com
-DOMAIN,iadworkbench.apple.com
 DOMAIN,marketing.services.apple
 DOMAIN,prd-usw2-requestattribution-iad.apple.com
 DOMAIN,proxy-skadnetwork.apple.com
 
-# --- 诊断、设备提交与遥测 ---
+# --- 2. 静默遥测与指标统计（已剔除 diagnostics 与 cstat 防止耗电重试） ---
 DOMAIN,aios-otel-collector.g.apple.com
 DOMAIN,axm-telemetry.apple.com
-DOMAIN,cstat.apple.com
-DOMAIN,cstat-origin.apple.com
-DOMAIN,cstat.cdn-apple.com
 DOMAIN,databeacon.apple.com
 DOMAIN,datacollection.apple.com
 DOMAIN,dejavu.apple.com
-DOMAIN,diagassets.apple.com
-DOMAIN,diagnostics.apple.com
 DOMAIN,graffiti-tags.apple.com
-DOMAIN,idiagnostics.apple.com
-DOMAIN,idiagnostics-mdn1.apple.com
-DOMAIN,iphonesubmissions.apple.com
-DOMAIN,iphonesubmissions-old.apple.com
 DOMAIN,littlebuddy.apple.com
+DOMAIN,metrics.icloud.com
+DOMAIN,metrics.mzstatic.com
 DOMAIN,msc-dct-prod.msc.apple.com
 DOMAIN,odin-signals.apple.com
-DOMAIN,phonesubmissions.apple.com
 DOMAIN,securemvt.apple.com
-DOMAIN,securemetrics.apple.com.cn
 
-# --- App 与媒体分析 ---
+# --- 3. 自带 App 与媒体行为分析埋点 ---
 DOMAIN,analytics-events.apple.com
 DOMAIN,app-events.infoapps.apple.com
 DOMAIN,books-analytics-events.apple.com
