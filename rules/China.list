@@ -81,36 +81,6 @@ DOMAIN-SUFFIX,bilibilipay.cn
 DOMAIN-SUFFIX,b23.tv
 DOMAIN-SUFFIX,bili2233.cn
 
-# ==================== 3. 阿里系 App（淘宝/天猫/支付宝/闲鱼/钉钉） ====================
-DOMAIN-SUFFIX,alibaba.com
-DOMAIN-SUFFIX,taobao.com
-DOMAIN-SUFFIX,tmall.com
-DOMAIN-SUFFIX,1688.com
-DOMAIN-SUFFIX,taopiaopiao.com
-DOMAIN-SUFFIX,fliggy.com
-DOMAIN-SUFFIX,alicdn.com
-DOMAIN-SUFFIX,alikunlun.com
-DOMAIN-SUFFIX,taobaocdn.com
-DOMAIN-SUFFIX,tbcdn.com
-DOMAIN-SUFFIX,aliimg.com
-DOMAIN-SUFFIX,alibabausercontent.com
-DOMAIN-SUFFIX,alicloudccp.com
-DOMAIN-SUFFIX,aliapp.com
-DOMAIN-SUFFIX,tb.cn
-DOMAIN-SUFFIX,cainiao.com
-DOMAIN-SUFFIX,ele.me
-DOMAIN-SUFFIX,elemecdn.com
-DOMAIN-SUFFIX,alipay.com
-DOMAIN-SUFFIX,alipay.cn
-DOMAIN-SUFFIX,alipayobjects.com
-DOMAIN-SUFFIX,antgroup.com
-DOMAIN-SUFFIX,antfin.com
-DOMAIN-SUFFIX,zmxy.com.cn
-DOMAIN-SUFFIX,goofish.com
-DOMAIN-SUFFIX,dingtalk.com
-DOMAIN-SUFFIX,dingtalk.cn
-DOMAIN-SUFFIX,dingtalkapps.com
-
 # ==================== 4. 京东（JD） ====================
 DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,jd.cn
