@@ -1,5 +1,5 @@
 # =====================================================================
-# Direct.list - 国内核心 App 与公共基础设施直连规则集（终极定稿版）
+# Direct.list - 国内核心 App 与公共基础设施直连规则集
 # 策略指向：DIRECT | 优先级：排在 Apple_Proxy 与 Global_Proxy 之后
 # =====================================================================
 
@@ -29,6 +29,7 @@ DOMAIN-SUFFIX,ctid.com.cn
 DOMAIN-SUFFIX,95516.com
 DOMAIN-SUFFIX,unionpay.com
 DOMAIN-SUFFIX,unionpaysecure.com
+DOMAIN-SUFFIX,cup.com.cn
 
 # --- 5. 集团通用 CDN、OSS 存储与下载分发 ---
 DOMAIN-SUFFIX,gtimg.com
@@ -38,13 +39,16 @@ DOMAIN-SUFFIX,kunlunar.com
 DOMAIN-SUFFIX,kunlunca.com
 DOMAIN,dldir1.qq.com
 
+# --- 6. 通用短链与云开发 ---
+DOMAIN-SUFFIX,url.cn
+DOMAIN-SUFFIX,qcloud.la
+DOMAIN-SUFFIX,myqcloud.com
+
 # ==================== 1. 微信（WeChat） ====================
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,weixin.qq.com
 DOMAIN-SUFFIX,wx.qq.com
-DOMAIN-SUFFIX,video.qq.com
-DOMAIN-SUFFIX,url.cn
 DOMAIN,wup.imtt.qq.com
 DOMAIN,weixin110.qq.com
 DOMAIN,vweixinf.tc.qq.com
@@ -54,14 +58,13 @@ DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,weixinbridge.com
 DOMAIN-SUFFIX,wxapp.tc.qq.com
-DOMAIN-SUFFIX,qcloud.la
-DOMAIN-SUFFIX,myqcloud.com
 DOMAIN-SUFFIX,tenpay.com
 DOMAIN-SUFFIX,wechatpay.com
 
 # ==================== 2. 哔哩哔哩（Bilibili） ====================
 DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,bilibili.cn
+DOMAIN-SUFFIX,bilibili.net
 DOMAIN-SUFFIX,biliapi.com
 DOMAIN-SUFFIX,biliapi.net
 DOMAIN-SUFFIX,biligame.com
@@ -81,7 +84,7 @@ DOMAIN-SUFFIX,bilibilipay.cn
 DOMAIN-SUFFIX,b23.tv
 DOMAIN-SUFFIX,bili2233.cn
 
-# ==================== 4. 京东（JD） ====================
+# ==================== 3. 京东（JD） ====================
 DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,jd.cn
 DOMAIN,img.300hu.com
@@ -104,7 +107,7 @@ DOMAIN-SUFFIX,daojia.com
 DOMAIN-SUFFIX,jddj.com
 DOMAIN-SUFFIX,yiyaojd.com
 
-# ==================== 5. 拼多多（Pinduoduo） ====================
+# ==================== 4. 拼多多（Pinduoduo） ====================
 DOMAIN-SUFFIX,pinduoduo.com
 DOMAIN-SUFFIX,yangkeduo.com
 DOMAIN-SUFFIX,pddpic.com
@@ -114,7 +117,7 @@ DOMAIN-SUFFIX,duoduomaicai.com
 DOMAIN-SUFFIX,pddpay.com
 DOMAIN-SUFFIX,pddim.com
 
-# ==================== 6. 滴滴出行（DiDi） ====================
+# ==================== 5. 滴滴出行（DiDi） ====================
 DOMAIN-SUFFIX,didi.cn
 DOMAIN-SUFFIX,didichuxing.com
 DOMAIN-SUFFIX,didiglobal.com
@@ -127,19 +130,23 @@ DOMAIN-SUFFIX,qingju.cn
 DOMAIN-SUFFIX,xiaojukeji.com
 DOMAIN-SUFFIX,didiwuxian.com
 
-# ==================== 7. BOSS直聘 ====================
+# ==================== 6. BOSS直聘 ====================
 DOMAIN-SUFFIX,zhipin.com
 DOMAIN-SUFFIX,bosszhipin.com
 DOMAIN-SUFFIX,dianzhangzhipin.com
 DOMAIN-SUFFIX,kanzhun.com
 
-# ==================== 8. 铁路12306 & 95306 ====================
+# ==================== 7. 铁路12306 & 95306 ====================
 DOMAIN-SUFFIX,12306.cn
 DOMAIN-SUFFIX,95306.cn
 DOMAIN-SUFFIX,rails.com.cn
+DOMAIN-SUFFIX,china-railway.com.cn
 
-# ==================== 9. 转转 & 多邻国国区补充 ====================
+# ==================== 8. 转转 & 多邻国国区 ====================
 DOMAIN-SUFFIX,zhuanzhuan.com
-DOMAIN-SUFFIX,zhuan-zhuan.cn
 DOMAIN-SUFFIX,zhuanstatic.com
 DOMAIN-SUFFIX,duolingo.cn
+
+# ==================== 9. 腾讯视频 ====================
+DOMAIN-SUFFIX,video.qq.com
+DOMAIN-SUFFIX,v.qq.com   
