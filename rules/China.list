@@ -1,6 +1,6 @@
 # =====================================================================
-# Direct.list - 国内核心 App 与公共基础设施直连规则集
-# 策略指向：DIRECT | 优先级：排在 Apple_Proxy 与 Global_Proxy 之后
+# Direct.list - 国内核心 App 与公共基础设施直连规则集（定稿 v3 完整版）
+# 策略指向：DIRECT | 优先级：排在黑名单代理规则之后、FINAL/MATCH 之前
 # =====================================================================
 
 # ==================== [公共模块] 全网与集团通用基础设施 ====================
@@ -33,10 +33,15 @@ DOMAIN-SUFFIX,cup.com.cn
 
 # --- 5. 集团通用 CDN、OSS 存储与下载分发 ---
 DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,gtimg.cn
+DOMAIN-SUFFIX,tc.qq.com
+DOMAIN-SUFFIX,smtcdns.com
+DOMAIN-SUFFIX,smtcdns.net
 DOMAIN-SUFFIX,aliyuncs.com
 DOMAIN-SUFFIX,cdngslb.com
 DOMAIN-SUFFIX,kunlunar.com
 DOMAIN-SUFFIX,kunlunca.com
+DOMAIN-SUFFIX,nosdn.127.net
 DOMAIN,dldir1.qq.com
 
 # --- 6. 通用短链与云开发 ---
@@ -51,13 +56,11 @@ DOMAIN-SUFFIX,weixin.qq.com
 DOMAIN-SUFFIX,wx.qq.com
 DOMAIN,wup.imtt.qq.com
 DOMAIN,weixin110.qq.com
-DOMAIN,vweixinf.tc.qq.com
-DOMAIN,vweixinthumb.tc.qq.com
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,weixinbridge.com
-DOMAIN-SUFFIX,wxapp.tc.qq.com
+DOMAIN-SUFFIX,wechatos.net
 DOMAIN-SUFFIX,tenpay.com
 DOMAIN-SUFFIX,wechatpay.com
 
@@ -82,13 +85,13 @@ DOMAIN-SUFFIX,bilipay.com
 DOMAIN-SUFFIX,bilibilipay.com
 DOMAIN-SUFFIX,bilibilipay.cn
 DOMAIN-SUFFIX,b23.tv
+DOMAIN-SUFFIX,acg.tv
 DOMAIN-SUFFIX,bili2233.cn
 
 # ==================== 3. 京东（JD） ====================
 DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,jd.cn
-DOMAIN,img.300hu.com
-DOMAIN,jvod.300hu.com
+DOMAIN-SUFFIX,300hu.com
 DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,jdcache.com
 DOMAIN-SUFFIX,jdcdn.com
@@ -109,6 +112,7 @@ DOMAIN-SUFFIX,yiyaojd.com
 
 # ==================== 4. 拼多多（Pinduoduo） ====================
 DOMAIN-SUFFIX,pinduoduo.com
+DOMAIN-SUFFIX,pinduoduo.net
 DOMAIN-SUFFIX,yangkeduo.com
 DOMAIN-SUFFIX,pddpic.com
 DOMAIN-SUFFIX,pddcdn.com
@@ -120,6 +124,7 @@ DOMAIN-SUFFIX,pddim.com
 # ==================== 5. 滴滴出行（DiDi） ====================
 DOMAIN-SUFFIX,didi.cn
 DOMAIN-SUFFIX,didichuxing.com
+# 如在海外使用国际版 DiDi，请注释掉下面这行
 DOMAIN-SUFFIX,didiglobal.com
 DOMAIN-SUFFIX,didialift.com
 DOMAIN-SUFFIX,didiauto.com
@@ -146,7 +151,3 @@ DOMAIN-SUFFIX,china-railway.com.cn
 DOMAIN-SUFFIX,zhuanzhuan.com
 DOMAIN-SUFFIX,zhuanstatic.com
 DOMAIN-SUFFIX,duolingo.cn
-
-# ==================== 9. 腾讯视频 ====================
-DOMAIN-SUFFIX,video.qq.com
-DOMAIN-SUFFIX,v.qq.com   
