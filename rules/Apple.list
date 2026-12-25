@@ -1,5 +1,5 @@
 # =====================================================================
-# Apple_Proxy.list - 美区 Apple 专属代理规则集（修正优化定稿版）
+# Apple_Proxy.list - 美区 Apple 专属代理规则集（定稿 v5 完整版）
 # =====================================================================
 
 # --- 1. 账号、商店与核心门户 ---
@@ -8,9 +8,11 @@ DOMAIN-SUFFIX,apple.co
 DOMAIN-SUFFIX,appleid.com
 DOMAIN-SUFFIX,appstore.com
 
-# --- 2. iCloud 云同步、开发套件与地图 ---
+# --- 2. iCloud 云同步、历史域名、开发套件与地图 ---
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,mac.com
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple-livephotoskit.com
@@ -21,22 +23,29 @@ DOMAIN-SUFFIX,applemusic.com
 DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,beatsbydre.com
 
-# --- 4. .apple 顶级域与 iCloud+ 私密接力出口 ---
+# --- 4. .apple 顶级域 ---
 DOMAIN-SUFFIX,apple
-DOMAIN-SUFFIX,apple-relay.cloudflare.com
-DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 
-# --- 5. 静态资源 CDN 与底层 DNS ---
-DOMAIN-SUFFIX,cdn-apple.com
-DOMAIN-SUFFIX,mzstatic.com
-DOMAIN-SUFFIX,aaplimg.com
+# --- 5. iCloud Private Relay（DNS 层） ---
 DOMAIN-SUFFIX,apple-dns.net
 
-# --- 6. Apple 官方直属 IPv4 段 ---
-IP-CIDR,63.92.224.0/19,no-resolve
-IP-CIDR,65.199.22.0/23,no-resolve
-IP-CIDR,139.178.128.0/18,no-resolve
-IP-CIDR,144.178.0.0/18,no-resolve
-IP-CIDR,192.35.50.0/24,no-resolve
-IP-CIDR,198.183.17.0/24,no-resolve
-IP-CIDR,205.180.175.0/24,no-resolve
+# --- 6. Private Cloud Compute / Apple Intelligence ---
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,apple-relay.akamaized.net
+# cp4.cloudflare.com 为通用 OHTTP 节点，暂注释防误伤
+# DOMAIN-SUFFIX,cp4.cloudflare.com
+
+# --- 7. 静态资源 CDN 与 Universal Links ---
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,cdn-apple.com
+
+# --- 8. Apple APNs 推送兜底 ---
+# 来源: support.apple.com/en-us/102266
+# IPv4
+IP-CIDR,17.249.0.0/16,no-resolve
+IP-CIDR,17.252.0.0/16,no-resolve
+IP-CIDR,17.57.144.0/22,no-resolve
+IP-CIDR,17.188.128.0/18,no-resolve
+IP-CIDR,17.188.20.0/23,no-resolve
