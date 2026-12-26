@@ -8,41 +8,6 @@
 DOMAIN-SUFFIX,amap.com
 DOMAIN-SUFFIX,amapauto.com
 DOMAIN-SUFFIX,autonavi.com
-DOMAIN-SUFFIX,gaode.com
-DOMAIN-SUFFIX,map.qq.com
-DOMAIN-SUFFIX,map.baidu.com
-DOMAIN-SUFFIX,map.bdimg.com
-
-# --- 2. 行为验证码 ---
-DOMAIN-SUFFIX,geetest.com
-DOMAIN-SUFFIX,geevisit.com
-DOMAIN-SUFFIX,dun.163.com
-DOMAIN-SUFFIX,cstaticdun.126.net
-DOMAIN-SUFFIX,cstaticdun1.126.net
-DOMAIN-SUFFIX,captcha.qq.com
-DOMAIN,turing.captcha.qcloud.com
-
-# --- 3. 统一支付网关 ---
-DOMAIN-SUFFIX,95516.com
-DOMAIN-SUFFIX,unionpay.com
-DOMAIN-SUFFIX,unionpaysecure.com
-DOMAIN-SUFFIX,cup.com.cn
-
-# --- 4. 集团通用 CDN、OSS 存储与下载分发 ---
-DOMAIN-SUFFIX,gtimg.com
-DOMAIN-SUFFIX,tc.qq.com
-DOMAIN-SUFFIX,smtcdns.com
-DOMAIN-SUFFIX,aliyuncs.com
-DOMAIN-SUFFIX,cdngslb.com
-DOMAIN-SUFFIX,kunlunar.com
-DOMAIN-SUFFIX,kunlunca.com
-DOMAIN-SUFFIX,nosdn.127.net
-DOMAIN,dldir1.qq.com
-
-# --- 5. 通用短链与云开发 ---
-DOMAIN-SUFFIX,url.cn
-DOMAIN-SUFFIX,qcloud.la
-DOMAIN-SUFFIX,myqcloud.com
 
 # ==================== 1. 微信（WeChat） ====================
 DOMAIN-SUFFIX,wechat.com
