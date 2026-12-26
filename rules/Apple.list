@@ -1,6 +1,7 @@
 # =====================================================================
-# Apple_Proxy.list - 美区 Apple 专属代理规则集 v5.1
-# 来源: support.apple.com/en-us/101555, 102266
+# Apple_Proxy.list - 美区 Apple 专属代理规则集 v6
+# 来源: support.apple.com/en-us/101555
+# 说明: APNs 直连（美区无需代理）；DigiCert 直连（美区无需代理）
 # =====================================================================
 
 # --- 1. 核心门户 ---
@@ -37,11 +38,4 @@ DOMAIN,cp4.cloudflare.com
 DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,cdn-apple.com
-
-# --- 8. APNs (support.apple.com/102266) ---
-# IPv4
-IP-CIDR,17.249.0.0/16,no-resolve
-IP-CIDR,17.252.0.0/16,no-resolve
-IP-CIDR,17.57.144.0/22,no-resolve
-IP-CIDR,17.188.128.0/18,no-resolve
-IP-CIDR,17.188.20.0/23,no-resolve  
+DOMAIN,appldnld.apple.com.edgesuite.net
