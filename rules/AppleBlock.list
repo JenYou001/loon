@@ -1,21 +1,26 @@
-# ============================================================
-# [4/4] Apple_Block.list - 最终安全稳定版
-# 策略指向：REJECT | 优先级：必须放在 Apple_Proxy 之前
-# ============================================================
+# =====================================================================
+# Apple_Block.list
+# 策略指向：REJECT
+# =====================================================================
 
 # --- 1. 广告、归因与 SKAdNetwork ---
 DOMAIN-SUFFIX,iadsdk.apple.com
+DOMAIN,advertising.apple.com
 DOMAIN,advp.apple.com
 DOMAIN,api-adservices.apple.com
 DOMAIN,banners.itunes.apple.com
 DOMAIN,iad.apple.com
 DOMAIN,iadcontent.apple.com
 DOMAIN,iadmoo.apple.com
-DOMAIN,marketing.services.apple
+DOMAIN,iadworkbench.apple.com
+DOMAIN,launch.apple.com
 DOMAIN,prd-usw2-requestattribution-iad.apple.com
 DOMAIN,proxy-skadnetwork.apple.com
+DOMAIN,skadnetwork.iad-apple.com.akadns.net
+DOMAIN-SUFFIX,iad-apple.com
+DOMAIN,iadctest.qwapi.com
 
-# --- 2. 静默遥测与指标统计（已剔除高耗电重试与售后诊断域） ---
+# --- 2. 静默遥测与指标统计 ---
 DOMAIN,aios-otel-collector.g.apple.com
 DOMAIN,axm-telemetry.apple.com
 DOMAIN,databeacon.apple.com
@@ -25,9 +30,8 @@ DOMAIN,graffiti-tags.apple.com
 DOMAIN,littlebuddy.apple.com
 DOMAIN,metrics.icloud.com
 DOMAIN,metrics.mzstatic.com
-DOMAIN,msc-dct-prod.msc.apple.com
 DOMAIN,odin-signals.apple.com
-DOMAIN,securemvt.apple.com
+DOMAIN,securemetrics.apple.com
 
 # --- 3. 自带 App 与媒体行为分析埋点 ---
 DOMAIN,analytics-events.apple.com
