@@ -1,5 +1,5 @@
 # =====================================================================
-# Direct.list - 国内核心 App 与公共基础设施直连规则集（定稿 v3 完整版）
+# Direct.list - 国内核心 App 与公共基础设施直连规则集 v3.2
 # 策略指向：DIRECT | 优先级：排在黑名单代理规则之后、FINAL/MATCH 之前
 # =====================================================================
 
@@ -22,18 +22,16 @@ DOMAIN-SUFFIX,cstaticdun1.126.net
 DOMAIN-SUFFIX,captcha.qq.com
 DOMAIN,turing.captcha.qcloud.com
 
-# --- 4. 统一支付网关 ---
+# --- 3. 统一支付网关 ---
 DOMAIN-SUFFIX,95516.com
 DOMAIN-SUFFIX,unionpay.com
 DOMAIN-SUFFIX,unionpaysecure.com
 DOMAIN-SUFFIX,cup.com.cn
 
-# --- 5. 集团通用 CDN、OSS 存储与下载分发 ---
+# --- 4. 集团通用 CDN、OSS 存储与下载分发 ---
 DOMAIN-SUFFIX,gtimg.com
-DOMAIN-SUFFIX,gtimg.cn
 DOMAIN-SUFFIX,tc.qq.com
 DOMAIN-SUFFIX,smtcdns.com
-DOMAIN-SUFFIX,smtcdns.net
 DOMAIN-SUFFIX,aliyuncs.com
 DOMAIN-SUFFIX,cdngslb.com
 DOMAIN-SUFFIX,kunlunar.com
@@ -41,7 +39,7 @@ DOMAIN-SUFFIX,kunlunca.com
 DOMAIN-SUFFIX,nosdn.127.net
 DOMAIN,dldir1.qq.com
 
-# --- 6. 通用短链与云开发 ---
+# --- 5. 通用短链与云开发 ---
 DOMAIN-SUFFIX,url.cn
 DOMAIN-SUFFIX,qcloud.la
 DOMAIN-SUFFIX,myqcloud.com
@@ -77,12 +75,10 @@ DOMAIN-SUFFIX,acgvideo.com
 DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bilivideo.net
-DOMAIN-SUFFIX,bilivideo.org
 DOMAIN-SUFFIX,bilipay.com
 DOMAIN-SUFFIX,bilibilipay.com
 DOMAIN-SUFFIX,bilibilipay.cn
 DOMAIN-SUFFIX,b23.tv
-DOMAIN-SUFFIX,acg.tv
 DOMAIN-SUFFIX,bili2233.cn
 
 # ==================== 3. 京东（JD） ====================
@@ -92,7 +88,6 @@ DOMAIN-SUFFIX,300hu.com
 DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,jdcache.com
 DOMAIN-SUFFIX,jdcdn.com
-DOMAIN-SUFFIX,jcloudcs.com
 DOMAIN-SUFFIX,jdcloud-oss.com
 DOMAIN-SUFFIX,jdcloudstatic.com
 DOMAIN-SUFFIX,jcloudvideo.com
@@ -121,21 +116,17 @@ DOMAIN-SUFFIX,pddim.com
 # ==================== 5. 滴滴出行（DiDi） ====================
 DOMAIN-SUFFIX,didi.cn
 DOMAIN-SUFFIX,didichuxing.com
-# 如在海外使用国际版 DiDi，请注释掉下面这行
 DOMAIN-SUFFIX,didiglobal.com
 DOMAIN-SUFFIX,didialift.com
 DOMAIN-SUFFIX,didiauto.com
 DOMAIN-SUFFIX,didistatic.com
-DOMAIN-SUFFIX,udache.com
 DOMAIN-SUFFIX,huaxiaozhu.com
 DOMAIN-SUFFIX,qingju.cn
 DOMAIN-SUFFIX,xiaojukeji.com
-DOMAIN-SUFFIX,didiwuxian.com
 
 # ==================== 6. BOSS直聘 ====================
 DOMAIN-SUFFIX,zhipin.com
 DOMAIN-SUFFIX,bosszhipin.com
-DOMAIN-SUFFIX,dianzhangzhipin.com
 DOMAIN-SUFFIX,kanzhun.com
 
 # ==================== 7. 铁路12306 & 95306 ====================
