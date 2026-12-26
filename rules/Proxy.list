@@ -1,18 +1,20 @@
 # =====================================================================
-# [3/4] Global_Proxy.list (Part 1/2) - 海外核心服务与 AI 生态代理规则集
-# 策略指向：Proxy | 优先级：排在 Apple_Proxy 之后、Direct 之前
+# Global_Proxy.list
+# 策略指向：Proxy
 # =====================================================================
 
 # ========== 1. 通用人机验证 / 支付 / 基础组件 ==========
 DOMAIN-SUFFIX,hcaptcha.com
-DOMAIN-SUFFIX,cloudflare.com
-DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,recaptcha.net
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,stripe.network
 DOMAIN-SUFFIX,gravatar.com
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,jsdelivr.net
+DOMAIN-SUFFIX,dash.cloudflare.com
+DOMAIN-SUFFIX,api.cloudflare.com
+DOMAIN-SUFFIX,workers.cloudflare.com
+DOMAIN,challenges.cloudflare.com
 
 # ========== 2. AdGuard ==========
 DOMAIN-SUFFIX,adguard.com
@@ -60,14 +62,12 @@ DOMAIN-SUFFIX,duck.com
 DOMAIN-SUFFIX,duck.co
 DOMAIN-SUFFIX,ddg.co
 DOMAIN-SUFFIX,ddg.gg
-DOMAIN-SUFFIX,duck.ai
 
 # ========== 6. Brave ==========
 DOMAIN-SUFFIX,brave.com
 DOMAIN-SUFFIX,bravesoftware.com
 DOMAIN-SUFFIX,brave.software
 DOMAIN-SUFFIX,brave.app
-DOMAIN-SUFFIX,bravecdn.com
 
 # ========== 7. Duolingo ==========
 DOMAIN-SUFFIX,duolingo.com
@@ -177,7 +177,6 @@ DOMAIN,heads4-ak-spotify-com.akamaized.net
 # ========== 13. Meta AI + Muse ==========
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,muse.ai
-DOMAIN-SUFFIX,museai.com
 DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,metaaiusercontent.com
@@ -185,8 +184,6 @@ DOMAIN-SUFFIX,ecto1usercontent.com
 DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,atmeta.com
-DOMAIN,meta.privacy-gateway.cloudflare.com
-DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
 DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
 DOMAIN,meta-ohttp-config-prod.fastly-edge.com
 DOMAIN,meta-agents-apps.workers.dev
@@ -199,4 +196,4 @@ DOMAIN-SUFFIX,monica.im
 DOMAIN-SUFFIX,manuscdn.com
 DOMAIN-SUFFIX,manusvm.computer
 DOMAIN-SUFFIX,manus.space
-DOMAIN,d1oupeiobkpcny.cloudfront.net
+DOMAIN,d1oupeiobkpcny.cloudfront.net   
