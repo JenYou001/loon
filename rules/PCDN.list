@@ -1,9 +1,9 @@
 # =====================================================================
-# PCDN_Block.list - PCDN 边缘吸血节点屏蔽规则集（Loon 零误杀优化定稿版）
-# 策略指向：REJECT | 优先级：必须排在 Direct.list 之前
+# PCDN_Block.list v2
+# 策略指向：REJECT
 # =====================================================================
 
-# ── 1. 精准特征词与正则兜底（已修复 appcdn/shopcdn 词缀误杀问题） ──
+# ── 1. 精准特征词与正则兜底 ──
 DOMAIN-REGEX,(^|[.-])pcdn([.-]|$)
 DOMAIN-REGEX,(^|\.)mcdn\.
 DOMAIN-KEYWORD,302ppio
@@ -11,8 +11,9 @@ DOMAIN-KEYWORD,302kodo
 DOMAIN-REGEX,.*p2p.*douyucdn\.cn
 DOMAIN-REGEX,.*p2p.*qq\.com
 
-# ── 2. 通用商业 PCDN 边缘计算平台（迅雷星域/节点之家/PPIO/混淆域） ──
+# ── 2. 通用商业 PCDN 边缘计算平台 ──
 DOMAIN-SUFFIX,bsclink.cn
+DOMAIN-SUFFIX,bsccdn.net
 DOMAIN-SUFFIX,gjfzpt.cn
 DOMAIN-SUFFIX,jomodns.cn
 DOMAIN-SUFFIX,kuiniuca.com
@@ -29,23 +30,21 @@ DOMAIN-SUFFIX,ahdohpiechei.com
 DOMAIN-SUFFIX,ppio.cloud
 DOMAIN-SUFFIX,yirujs.com
 DOMAIN-SUFFIX,xinqiucc.com
-DOMAIN-SUFFIX,pplive-p2p.com
-DOMAIN-SUFFIX,yfcloud.com
-DOMAIN-SUFFIX,kspcdn.com
-DOMAIN-SUFFIX,ws-p2p.com
 
-# ── 3. B站（Bilibili）MCDN 与 P2P 调度节点 ──
+# ── 3. B站 MCDN / PCDN ──
 DOMAIN-SUFFIX,mcdn.bilivideo.cn
 DOMAIN-SUFFIX,mcdn.bilivideo.com
-DOMAIN-SUFFIX,mcdn.bilivideo.xyz
+DOMAIN-SUFFIX,mcdn.bilivideo.net
+DOMAIN-SUFFIX,pcdn.bilivideo.cn
+DOMAIN-SUFFIX,pcdn.bilivideo.com
 DOMAIN-SUFFIX,p2p.bilivideo.com
 DOMAIN-SUFFIX,p2p.bilivideo.cn
 DOMAIN-SUFFIX,mountaintoys.cn
-DOMAIN,h2.smtcdns.net
+DOMAIN-SUFFIX,h2.smtcdns.net
 DOMAIN,ppio.bilivideo.com
 DOMAIN,kodo.bilivideo.com
 
-# ── 4. 爱奇艺（iQIYI）HCDN 与 P2P 节点 ──
+# ── 4. 爱奇艺 HCDN / P2P ──
 DOMAIN-SUFFIX,tpa-hcdn.iqiyi.com
 DOMAIN-SUFFIX,hcdn.qiyi.com
 DOMAIN-SUFFIX,p2p.qiyi.com
@@ -68,11 +67,19 @@ DOMAIN-SUFFIX,p2plive-ali.douyucdn.cn
 DOMAIN-SUFFIX,p2plive-ws.douyucdn.cn
 DOMAIN-SUFFIX,p2plog.douyucdn.cn
 DOMAIN-SUFFIX,p2pvod-ws.douyucdn.cn
+DOMAIN-SUFFIX,stun.douyucdn.cn
+DOMAIN-SUFFIX,stun1.douyucdn.cn
+DOMAIN-SUFFIX,stun.hitv.com
 DOMAIN-SUFFIX,p2p.huya.com
 DOMAIN-SUFFIX,p2p.xunlei.com
 
-# ── 6. 腾讯系（视频与音乐 P2P；已剔除游戏更新通道避免下载限速） ──
+# ── 6. 腾讯系（视频 P2P；游戏更新通道不拦） ──
 DOMAIN-SUFFIX,p2p.qq.com
 DOMAIN-SUFFIX,p2ptun.qq.com
+DOMAIN-SUFFIX,hcdn.video.qq.com
+DOMAIN-SUFFIX,pcdn.video.qq.com
+DOMAIN-SUFFIX,vodlive.qq.com
+DOMAIN-SUFFIX,pcdn.yximgs.com
 DOMAIN,p.tencentmusic.com
 DOMAIN,iwan-s.video.qq.com
+DOMAIN,pcdn.xmcdn.com   
