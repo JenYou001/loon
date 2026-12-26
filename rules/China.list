@@ -22,9 +22,6 @@ DOMAIN-SUFFIX,cstaticdun1.126.net
 DOMAIN-SUFFIX,captcha.qq.com
 DOMAIN,turing.captcha.qcloud.com
 
-# --- 3. 国家级实名认证 ---
-DOMAIN-SUFFIX,ctid.com.cn
-
 # --- 4. 统一支付网关 ---
 DOMAIN-SUFFIX,95516.com
 DOMAIN-SUFFIX,unionpay.com
