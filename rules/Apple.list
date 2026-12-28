@@ -6,6 +6,7 @@
 
 # --- 1. 核心门户 ---
 DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,appsto.re
 DOMAIN-SUFFIX,apple.co
 DOMAIN-SUFFIX,apple.news
 
