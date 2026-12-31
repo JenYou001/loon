@@ -184,13 +184,5 @@ DOMAIN,meta-ohttp-config-prod.fastly-edge.com
 DOMAIN,meta-agents-apps.workers.dev
 DOMAIN-SUFFIX,llama.com
 
-# ========== 14. Manus & Monica ==========
-DOMAIN-SUFFIX,manus.im
-DOMAIN-SUFFIX,manus.ai
-DOMAIN-SUFFIX,monica.im
-DOMAIN-SUFFIX,manuscdn.com
-DOMAIN-SUFFIX,manusvm.computer
-DOMAIN-SUFFIX,manus.space
-DOMAIN,d1oupeiobkpcny.cloudfront.net
 
 DOMAIN-SUFFIX,hsck123.com
