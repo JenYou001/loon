@@ -105,10 +105,8 @@ DOMAIN-SUFFIX,usercontent.dev
 DOMAIN-SUFFIX,quiz.directory
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,91.108.4.0/22,no-resolve
-IP-CIDR,91.108.8.0/22,no-resolve
-IP-CIDR,91.108.12.0/22,no-resolve
-IP-CIDR,91.108.16.0/22,no-resolve
-IP-CIDR,91.108.20.0/22,no-resolve
+IP-CIDR,91.108.8.0/21,no-resolve
+IP-CIDR,91.108.16.0/21,no-resolve
 IP-CIDR,91.108.56.0/22,no-resolve
 IP-CIDR,149.154.160.0/20,no-resolve
 IP-CIDR,185.76.151.0/24,no-resolve
@@ -141,7 +139,6 @@ DOMAIN-SUFFIX,githubstatus.com
 DOMAIN-SUFFIX,githubapp.com
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,ghcr.io
-DOMAIN-SUFFIX,gh.io
 DOMAIN-SUFFIX,git.io
 
 # ========== 11. Reddit ==========
@@ -184,8 +181,7 @@ DOMAIN,meta-ohttp-config-prod.fastly-edge.com
 DOMAIN,meta-agents-apps.workers.dev
 DOMAIN-SUFFIX,llama.com
 
-
-# --- hsck / javchu / 44ck ---
+# ========== 14. 第三方视频 ==========
 DOMAIN-SUFFIX,hsck123.com
 DOMAIN-SUFFIX,cdn2020.com
 DOMAIN-SUFFIX,44ck.net
