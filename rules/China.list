@@ -67,7 +67,6 @@ DOMAIN-SUFFIX,b23.tv
 DOMAIN-SUFFIX,bili2233.cn
 DOMAIN-SUFFIX,bigfun.cn
 DOMAIN-SUFFIX,bigfunapp.cn
-DOMAIN-SUFFIX,smtcdns.net
 
 # ==================== 3. 京东（JD） ====================
 DOMAIN-SUFFIX,jd.com
@@ -97,7 +96,6 @@ DOMAIN-SUFFIX,pddpic.com
 DOMAIN-SUFFIX,pddugc.com
 DOMAIN-SUFFIX,duoduomaicai.com
 DOMAIN-SUFFIX,ourdvsss.com
-DOMAIN-SUFFIX,v.smtcdns.net
 
 # ==================== 5. 滴滴出行（DiDi） ====================
 DOMAIN-SUFFIX,didi.cn
@@ -114,7 +112,7 @@ DOMAIN-SUFFIX,zhipin.com
 DOMAIN-SUFFIX,bosszhipin.com
 DOMAIN-SUFFIX,kanzhun.com
 
-# ==================== 7. 铁路12306 & 95306 ====================
+# ==================== 7. 铁路12306 ====================
 DOMAIN-SUFFIX,12306.cn
 DOMAIN-SUFFIX,95306.cn
 DOMAIN-SUFFIX,china-railway.com.cn
