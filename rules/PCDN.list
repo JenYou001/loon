@@ -12,7 +12,6 @@ DOMAIN-REGEX,.*p2p.*douyucdn\.cn
 DOMAIN-REGEX,.*p2p.*qq\.com
 
 # ── 2. 通用商业 PCDN 边缘计算平台 ──
-DOMAIN-SUFFIX,bsclink.cn
 DOMAIN-SUFFIX,bsccdn.net
 DOMAIN-SUFFIX,gjfzpt.cn
 DOMAIN-SUFFIX,jomodns.cn
@@ -28,7 +27,6 @@ DOMAIN-SUFFIX,nexusedgeio.com
 DOMAIN-SUFFIX,ietheivaicai.com
 DOMAIN-SUFFIX,ahdohpiechei.com
 DOMAIN-SUFFIX,ppio.cloud
-DOMAIN-SUFFIX,yirujs.com
 DOMAIN-SUFFIX,xinqiucc.com
 
 # ── 3. B站 MCDN / PCDN ──
@@ -82,4 +80,4 @@ DOMAIN-SUFFIX,vodlive.qq.com
 DOMAIN-SUFFIX,pcdn.yximgs.com
 DOMAIN,p.tencentmusic.com
 DOMAIN,iwan-s.video.qq.com
-DOMAIN,pcdn.xmcdn.com   
+DOMAIN,pcdn.xmcdn.com
