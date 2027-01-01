@@ -185,10 +185,10 @@ DOMAIN,meta-agents-apps.workers.dev
 DOMAIN-SUFFIX,llama.com
 
 
+# --- hsck / javchu / 44ck ---
 DOMAIN-SUFFIX,hsck123.com
 DOMAIN-SUFFIX,cdn2020.com
 DOMAIN-SUFFIX,44ck.net
-DOMAIN-SUFFIX,23.225.11.173
-DOMAIN-SUFFIX,222.adbck.cc
+DOMAIN-SUFFIX,adbck.cc
 IP-CIDR,23.225.11.173/32
 IP-CIDR,23.224.182.20/32
