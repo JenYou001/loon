@@ -2,14 +2,9 @@
 # Direct.list - 国内核心 App 与公共基础设施直连规则集 v3.5
 # 策略指向：DIRECT
 # =====================================================================
-
-# ==================== [公共模块] 阿里公共 CDN ====================
-# 被第三方网站 CNAME 调用的阿里云 CDN 加速域
+# --- 阿里公共 CDN / OSS（第三方网站视频/图片托管） ---
+DOMAIN-SUFFIX,aliyuncs.com
 DOMAIN-SUFFIX,alicdn.com
-DOMAIN-SUFFIX,alikunlun.com
-DOMAIN-SUFFIX,cdngslb.com
-DOMAIN-SUFFIX,kunlungr.com
-DOMAIN-SUFFIX,kunluncan.com
 
 # --- 地图与定位（高德） ---
 DOMAIN-SUFFIX,amap.com
