@@ -182,8 +182,8 @@ DOMAIN,meta-agents-apps.workers.dev
 DOMAIN-SUFFIX,llama.com
 
 # ========== 14. 第三方视频 ==========
-DOMAIN-SUFFIX,44ck.net
-DOMAIN-SUFFIX,adbck.cc
-DOMAIN-SUFFIX,cdn2020.com
-IP-CIDR,23.225.11.173/32
-IP-CIDR,23.224.182.20/32
+#DOMAIN-SUFFIX,44ck.net
+#DOMAIN-SUFFIX,adbck.cc
+#DOMAIN-SUFFIX,cdn2020.com
+#IP-CIDR,23.225.11.173/32
+#IP-CIDR,23.224.182.20/32
